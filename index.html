@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#060f26">
-<meta name="description" content="在紫藤下放一盏心愿灯，看星鲸点亮夜空。转动镜子引来月光，追逐萤火，或与身边的人点亮双星。">
-<title>星愿之夜 · 向星空许愿</title>
+<meta name="description" content="2027 新年快乐！点亮海岸灯塔，把新年祝福写进烟花，邀朋友一起许愿、闯关。">
+<title>新年快乐 · 2027 星愿之夜</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ffbf63' d='M20 0 Q22 18 40 20 Q22 22 20 40 Q18 22 0 20 Q18 18 20 0'/%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box}
@@ -715,6 +715,108 @@ body.flying footer{pointer-events:none;visibility:hidden}
  #levels10{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
  #levels10 span{font-size:13px;letter-spacing:0}#levels10 button{min-height:59px;gap:2px}#atlas10 p{margin-top:6px}
 }
+/* New Year on the coast */
+#stage header .brand{color:#ffe7aa}
+#stage #wall{background:linear-gradient(135deg,#67232eab,#441529c9);border-color:#ffbf7882;color:#fff2d0}
+#center .year11{font:italic 500 clamp(27px,min(3.5vw,5.4vh),57px)/1 Georgia,serif;color:#ffe3a5;letter-spacing:.16em;padding-left:.16em;display:flex;align-items:center;gap:.42em;text-shadow:0 1px 20px #e27c3e91;margin:0 0 .26em}
+.year11 i{width:2.12em;height:1px;background:linear-gradient(90deg,transparent,#ffe1a4b3);position:relative}
+.year11 i:last-child{transform:rotate(180deg)}
+.year11 i:after{content:"";position:absolute;width:.16em;height:.16em;top:-.08em;right:0;background:#ffe298;transform:rotate(45deg)}
+#stage #title{font-size:clamp(48px,min(7.2vw,11.8vh),134px);line-height:1.18;letter-spacing:.096em;padding-left:.096em;font-family:STKaiti,KaiTi,"Kaiti SC",var(--serif);color:#ffe6a1;font-weight:600;filter:drop-shadow(0 4px 13px #d74c264a)}
+@supports (-webkit-background-clip:text){
+ #stage #title{background:linear-gradient(165deg,#fff8dd 12%,#ffe3a3 56%,#ffbb76 93%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+}
+#stage #center:before{background:radial-gradient(ellipse,#21092383,transparent 70%)}
+#stage #center .verse{font-weight:500;color:#fff1d9;margin-top:1.75vh;letter-spacing:.13em}
+#stage #center .actions{margin-top:3vh}
+#stage #center #wish{background:linear-gradient(123deg,#c02630,#ef4730 55%,#c02623);color:#fff4d2;border-color:#ffcb82;box-shadow:0 4px 22px #c1222a66,inset 0 0 0 3px #df3c2b, inset 0 0 0 4px #ffdf8c66}
+#center #wish .ico{color:#ffe2a4}
+#stage #center #meet{background:#360f2d94;border-color:#ffdf9a94}
+#stage .sky-tools{background:linear-gradient(150deg,#431832f0,#210e26ee 57%,#3e1729ed);border-color:#ffcf865e;box-shadow:0 5px 40px #0007,inset 0 1px #ffdc9d33}
+#stage .sky-tools button+button:before{background:linear-gradient(transparent,#ffe3a161,transparent)}
+#minor11{display:flex;align-items:center;gap:19px;margin-top:1.3vh}
+#stage #minor11 button{margin:0;color:#fff1d5;font-size:15px;letter-spacing:.06em;min-height:44px;gap:7px;white-space:nowrap;text-shadow:0 1px 3px #180620,0 0 8px #180620}
+#minor11 .ico{width:18px;height:18px;color:#ffe094}
+#minor11 #progress11{color:#ffda93;font-size:.92em;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+#minor11>i{width:1px;height:13px;background:#ffe4ac6b}
+#stage #landscape:after,#stage #landscape:before{display:none}
+#stage #beacon11[hidden]{display:none}
+#picks9 button{padding-block:14px}
+#picks9 small{font-size:12px}
+#menu9 h2,#atlasTitle{color:#ffe3ac}
+#menu9,#atlas10{background:radial-gradient(ellipse at 90% -10%,#802c43,#341735 47%,#101832)}
+#grids10{border-radius:19px;row-gap:3px}
+#grids10 button[aria-pressed=true]{background:#ffe2ab;color:#531521}
+#levels10 button{min-height:71px}
+#scenePicks button{height:clamp(44px,8.8vh,83px)}
+#trip10 button,#guide10 button{touch-action:manipulation}
+#stage .rain11 #catcher{margin:78px auto 75px;min-height:0}
+#stage .rain11 #gameWelcome{padding:0;gap:13px}
+#stage .rain11 #gameWelcome .actBottom{margin-top:7px}
+#stage .rain11 #gameStats{margin-top:0}
+#stage .rain11 .starMark{height:clamp(65px,13vh,120px)}
+#stage .rain11 #gameWelcome h3{font-size:clamp(27px,6.5vw,46px)}
+#stage .rain11 #gameHint{font-size:clamp(14px,3.55vw,17px);line-height:1.55}
+.drop7 strong{position:absolute;inset:0;display:grid;place-items:center;color:#582d13;font:700 clamp(15px,3.7vmin,21px)/1 var(--sans);pointer-events:none}
+.drop7 .diamond11{display:none}
+.drop7.cool11 svg{display:none}
+.drop7.cool11 .diamond11{display:block;filter:drop-shadow(0 0 12px #54c9ff)}
+.drop7.target11{box-shadow:0 0 0 2px #ffe79a,0 0 22px #ffd26f,inset 0 0 12px #ffe694}
+#studio #artHint{display:flex;align-items:center;justify-content:center;gap:13px;font-size:14px;margin:10px auto}
+#reflect11{min-height:39px;padding:0 16px;border-radius:24px;color:#ffedc8;font-size:14px;white-space:nowrap}
+#reflect11[aria-pressed=true]{background:#ffdf99;color:#44202a}
+#stage .hint11{margin:0;letter-spacing:.045em}
+@media(max-aspect-ratio:11/10){
+ #stage #title{font-size:clamp(36px,min(14.8vw,7.3vh),89px)}
+ #stage #center{top:54.4%}
+ #stage #center .verse{margin-top:1vh;font-size:clamp(14px,min(3.76vw,2.22vh),21px)}
+ #stage #center .actions{margin-top:2.15vh}
+ #center .year11{font-size:clamp(22px,min(6.5vw,3.6vh),34px)}
+ #minor11{margin-top:.48vh;gap:13px}
+ #stage #minor11 button{font-size:13px;gap:5px}
+}
+@media(max-width:475px){
+ #picks9 button{padding:10px 2px;gap:4px}
+ #picks9 .ico{width:25px;height:25px}
+ #menu9{padding:23px 14px 14px}#picks9{margin:13px 0}
+ #studio #artHint{font-size:12px;gap:7px}#reflect11{padding:0 10px;font-size:13px}
+}
+@media(max-width:365px){#stage #minor11 button{font-size:12px}#stage #center .verse{letter-spacing:.05em}#minor11{gap:9px}}
+@media(max-height:680px) and (max-aspect-ratio:11/10){
+ #stage #center{top:54.25%}#stage #center .actions{margin-top:1.75vh}
+ #stage #center .verse{margin-top:.6vh}
+ #stage #minor11 button{min-height:34px}#minor11{margin-top:3px}
+ #center .year11{font-size:20px;margin-bottom:3px}
+ #stage .rain11 .starMark{height:57px}
+ #stage .rain11 #gameWelcome{gap:8px}
+ #levels10 button{min-height:62px;gap:3px}
+ #picks9 small{display:none}
+}
+@media(min-aspect-ratio:11/10) and (max-height:620px){
+ #stage #title{font-size:min(7.3vw,10.7vh)}
+ #stage #center .verse{margin-top:1vh;font-size:clamp(12px,1.7vw,16px);letter-spacing:.06em}
+ #stage #center .actions{margin-top:2vh}
+ #center .year11{font-size:clamp(16px,4.8vh,25px);margin-bottom:1.3vh}
+ #stage #minor11 button{font-size:12px;min-height:33px;gap:4px}
+ #minor11{gap:10px;margin-top:2px}
+}
+@media(max-height:540px){
+ #stage .rain11 #catcher{margin:44px auto 47px}
+ #stage .rain11 #gameWelcome{gap:4px}
+ #stage .rain11 #gameWelcome .starMark{display:none}
+ #stage .rain11 #gameWelcome .actBottom{margin-top:4px}
+ #stage .rain11 #gameWelcome h3{font-size:23px}
+ #studio #artHint{margin:2px auto 4px}
+ #studio #reflect11{min-height:31px}
+ #atlas10{padding-block:9px}
+ #grids10 button{height:29px;font-size:13px}
+ #atlas10 h2{font-size:19px}
+ #picks9 button{padding:7px 10px}
+ #picks9{margin:10px 0}
+ #levels10 button{min-height:53px}
+}
+@media(max-width:550px) and (min-aspect-ratio:11/10){#progress11,#minor11 .ico{display:none}}
+
 </style>
 </head>
 <body>
@@ -746,21 +848,22 @@ body.flying footer{pointer-events:none;visibility:hidden}
 <path fill="currentColor" stroke="none" d="M31 5Q32 14 39 15Q32 16 31 25Q30 16 23 15Q30 14 31 5"/></svg>星愿之夜</div>
 <nav aria-label="心愿墙、声音与分享">
 <button id="wall" class="glass" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#stars5"/></svg>心愿墙</button>
-<button id="sound" class="glass" aria-label="开启烟花音效" aria-pressed="false" title="开启烟花音效">
+<button id="sound" class="glass" aria-label="开启音效" aria-pressed="false" title="开启音效">
 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#voice"/><path id="waves" d="M16 10l5 5m0-5-5 5"/></svg></button>
 <button id="share" aria-label="分享" class="glass" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#out"/></svg><span>分享</span></button>
 </nav></header>
 <button id="moon" aria-label="轻触月亮，看流星雨" title="点月亮看流星雨"></button>
 <button class="hit8" id="whaleHit" title="跟星鲸一起游" aria-label="引导星鲸漫游"></button>
 <button class="hit8" id="boatHit" title="拆开纸船来信" aria-label="拆开纸船来信" aria-haspopup="dialog"></button>
+<button class="hit8" id="beacon11" aria-label="点亮灯塔，放新年烟花" title="点亮灯塔"></button>
 <main id="center">
-<h1 id="title">向星空许愿</h1>
-<p class="verse">今夜，愿你的心事有星光回应。</p>
+<div class="year11"><i></i>2027<i></i></div><h1 id="title">新年快乐</h1>
+<p class="verse">愿新的一年，所念皆有回响。</p>
 <div class="actions">
-<button id="wish" class="pill gold" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#lamp"/></svg>放飞心愿</button>
+<button id="wish" class="pill gold" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#lamp"/></svg>新年许愿</button>
 <button id="meet" class="pill glass" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#stars5"/></svg>遇见一盏灯</button>
 </div>
-<button id="landscape" title="换夜景" aria-label="换夜景" aria-haspopup="dialog"><b id="swatch9"></b><span id="look9">极光海</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h17l-4-4m5 12H4l4 4"/></svg></button>
+<div id="minor11"><button id="landscape" title="换夜景" aria-label="换夜景" aria-haspopup="dialog"><b id="swatch9"></b><span id="look9">极光海</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h17l-4-4m5 12H4l4 4"/></svg></button><i></i><button id="homeAtlas11" aria-haspopup="dialog"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16 8 7l9 4 3-7m-2 9-4 6-8-1"/><circle cx="8" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="14" cy="19" r="1.6"/><circle cx="18" cy="11" r="2"/></svg>闯关星图 <span id="progress11"></span></button></div>
 
 
 
@@ -769,9 +872,9 @@ body.flying footer{pointer-events:none;visibility:hidden}
 <footer>
 
 <div class="sky-tools">
-<button id="flies7"><canvas width="128" height="108" aria-hidden="true"></canvas><span>捉萤火</span></button>
-<button id="mirrors7"><canvas width="128" height="108" aria-hidden="true"></canvas><span>月光迷阵</span></button>
-<button id="voyage7"><canvas width="128" height="108" aria-hidden="true"></canvas><span>星鲸漫游</span></button>
+<button id="draw" aria-haspopup="dialog"><canvas width="128" height="108" aria-hidden="true"></canvas><span>新年签</span></button>
+<button id="compose" aria-haspopup="dialog"><canvas width="128" height="108" aria-hidden="true"></canvas><span>烟花寄语</span></button>
+<button id="light11"><canvas width="128" height="108" aria-hidden="true"></canvas><span>点亮灯塔</span></button>
 <button id="pair7"><canvas width="128" height="108" aria-hidden="true"></canvas><span>双星合拍</span></button>
 <button id="more9" aria-haspopup="dialog"><canvas width="128" height="108" aria-hidden="true"></canvas><span>更多玩法</span></button>
 
@@ -807,7 +910,7 @@ body.flying footer{pointer-events:none;visibility:hidden}
  <button id="next10" class="gold" hidden>下一关</button>
 </div>
  <div id="studio">
-  <p class="actHint" id="artHint">轻点连星，或用手指画出一条星轨</p>
+<div id="artHint"><button class="glass" aria-pressed="false" id="reflect11">镜像画笔</button><span class="hint11" id="paintHint11"></span></div>
   <div id="frame7">
    <canvas id="artCanvas" tabindex="0" aria-label="星空画布，用方向键移动，回车落星" aria-describedby="artHint"></canvas>
    <span id="artCount" aria-live="polite"></span>
@@ -819,7 +922,7 @@ body.flying footer{pointer-events:none;visibility:hidden}
   </div>
  </div>
  <div id="catcher" hidden>
-  <div id="gameStats" hidden><span>已接住 <b id="caught">0</b> 颗</span><span>还剩 <b id="seconds">15</b> 秒</span><i id="timeLine"></i></div>
+  <div id="gameStats" hidden><span><b id="caught">0</b> / <span id="goal11"></span> 颗</span><span>还剩 <b id="seconds">15</b> 秒</span><i id="timeLine"></i></div>
   <div id="skyField" hidden></div>
   <div id="gameWelcome">
    <svg class="starMark" aria-hidden="true" viewBox="0 0 80 80"><use href="#gem7"/></svg>
@@ -833,18 +936,27 @@ body.flying footer{pointer-events:none;visibility:hidden}
 </div>
 <dialog id="atlas10" aria-labelledby="atlasTitle">
 <button class="close" aria-label="关闭"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button>
-<h2 id="atlasTitle">月夜星图</h2>
-<div id="grids10"><button data-book="mirrors">月光迷阵</button><button data-book="flies">捉萤火</button><button data-book="voyage">星鲸漫游</button></div>
+<h2 id="atlasTitle">新年闯关星图</h2>
+<div id="grids10"><button data-book="mirrors">月光迷阵</button><button data-book="flies">捉萤火</button><button data-book="voyage">星鲸漫游</button><button data-book="skip">打水漂</button><button data-book="game">接星星</button><button data-book="pair">双星合拍</button></div>
 <div id="meter10"><span></span><i></i></div>
 <div id="levels10"></div>
 <p id="record10"></p>
 </dialog>
-<dialog id="menu9" aria-labelledby="menuTitle"><button class="close" aria-label="关闭"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button><h2 id="menuTitle">月夜漫游</h2><div id="picks9"><button id="compose" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#feather"/></svg><span>烟花寄语<small>用烟花写一句话</small></span></button>
+<dialog id="menu9" aria-labelledby="menuTitle"><button class="close" aria-label="关闭"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button><h2 id="menuTitle">新年游园会</h2><div id="picks9">
+<button id="game7"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1.4 14.2 6l5 .7-3.6 3.6.9 5L12 13l-4.5 2.3.9-5-3.6-3.6 5-.7Z" fill="currentColor" fill-opacity=".2"/><path d="M2 15c2 8 17 8 20 0M3 7v4m18-2v3"/></svg><span>接星星<small>接住新年祝福</small></span></button>
+<button id="skip7"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 11Q7-4 12 12Q15 4 21 12" stroke-dasharray="2 3"/><ellipse cx="12" cy="15" rx="3.5" ry="1.8"/><path d="M4 15q-4 6 8 6t8-6"/></svg><span>打水漂<small>穿涟漪，点花灯</small></span></button>
+<button id="mirrors7" ><svg class="ico" aria-hidden="true" viewBox="0 0 32 32"><path d="m4 21 11-18 13 20-12 6Z" fill="#98abff33"/><path d="m16 28-1-24m-11 17 12-3 12 5"/><path d="m1 14 9-2 11 4 10-7" stroke="#fff7bc" stroke-width="2"/><path d="M25 4h4m-2-2v4"/></svg><span>月光迷阵<small>引月光点亮灯笼</small></span></button>
+<button id="flies7" ><svg class="ico" aria-hidden="true" viewBox="0 0 32 32"><path d="M11 4h10v5c0 3 5 3 5 9v6q0 5-5 5H11q-5 0-5-5v-6c0-6 5-6 5-9z" fill="#5ec9b236"/><path d="M10 8h12M10 4h12M10 16l-1 4"/><path d="M16 12q.5 6 5 6-4.5.5-5 6-1-5.5-5-6 4.5 0 5-6" fill="#ffed9f" stroke="none"/><circle cx="22" cy="24" r="1" fill="#fff6ac"/><path d="M26 5h4m-2-2v4"/></svg><span>捉萤火<small>收集六朵萤火花</small></span></button>
+<button id="voyage7"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 13C5 8 9 9 13 12Q19 15 19 8C17 8 16 6 16 4Q19 4 20 6Q21 4 23 4Q23 8 21 9C20 22 4 21 2 13Z"/><path d="M6 13h.3M11 7q0-4-3-4m3 4q0-3 2-3"/></svg><span>星鲸漫游<small>游过五片星空</small></span></button>
+<button id="map7"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 16 3-9 9 4 3-7m-2 9-4 6-8-1"/><g fill="#1a2942"><circle cx="8" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="14" cy="19" r="1.6"/><circle cx="18" cy="11" r="2"/></g><path fill="currentColor" stroke="none" d="m20 0 1.2 3L24 4l-2.8 1L20 8l-1.2-3L16 4l2.8-1Z"/></svg><span>画星座<small>试试镜像画笔</small></span></button>
 <button id="openMail8" aria-haspopup="dialog"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 11l10 3 10-3-4 7H6ZM7 12l5-9 5 9M12 4v10M5 21h14"/></svg><span>纸船来信<small>按心情拆一封信</small></span></button>
-<button id="skip7"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 11Q7-4 12 12Q15 4 21 12" stroke-dasharray="2 3"/><ellipse cx="12" cy="15" rx="3.5" ry="1.8"/><path d="M4 15q-4 6 8 6t8-6"/></svg><span>打水漂<small>试试能跳几下</small></span></button>
-<button id="game7"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1.4 14.2 6l5 .7-3.6 3.6.9 5L12 13l-4.5 2.3.9-5-3.6-3.6 5-.7Z" fill="currentColor" fill-opacity=".2"/><path d="M2 15c2 8 17 8 20 0M3 7v4m18-2v3"/></svg><span>接星星<small>挑战十五秒星雨</small></span></button>
-<button id="map7"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 16 3-9 9 4 3-7m-2 9-4 6-8-1"/><g fill="#1a2942"><circle cx="8" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="14" cy="19" r="1.6"/><circle cx="18" cy="11" r="2"/></g><path fill="currentColor" stroke="none" d="m20 0 1.2 3L24 4l-2.8 1L20 8l-1.2-3L16 4l2.8-1Z"/></svg><span>画星座<small>画一片自己的星空</small></span></button>
-<button id="draw" aria-haspopup="dialog"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 7-6 7 6v13H5ZM12 2V.7M12 6v1"/><path d="M12 9q.6 4 4 5-3.4.8-4 5-.7-4.2-4-5 3.3-1 4-5" fill="currentColor" stroke="none"/></svg><span>星愿签<small>抽一句今晚的祝福</small></span></button></div><p>轻触月亮看流星雨，长按夜空放爱心烟花。</p></dialog>
+<button id="sceneMoon11"><svg class="ico" aria-hidden="true" viewBox="0 0 32 32"><path d="M18 2 21 9 29 11 22 16 24 24 17 20 10 24 12 16 6 11 14 9Z M7 18 1 24M8 24 3 29M16 25 11 30"/></svg><span>流星雨<small>看流星划过夜空</small></span></button>
+</div><p>轻触夜空放烟花，长按还能点亮一颗心。</p></dialog>
+
+
+
+
+
 <dialog id="letter8" aria-labelledby="letterTitle">
 <button class="close" aria-label="关闭"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button>
 <div class="post8" aria-hidden="true"><i></i><canvas id="letterBoat" width="310" height="170"></canvas><i></i></div>
@@ -904,7 +1016,7 @@ body.flying footer{pointer-events:none;visibility:hidden}
 <dialog id="writebox" aria-labelledby="writeTitle">
 <button class="close" aria-label="关闭"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button>
 <canvas id="lanternIcon" width="176" height="170" aria-hidden="true"></canvas>
-<h2 id="writeTitle">写下你的心愿</h2>
+<h2 id="writeTitle">写下新年心愿</h2>
 <form id="form">
 <div class="entry"><textarea autofocus id="words" aria-label="我的心愿" rows="3" maxlength="180" placeholder="我希望……"></textarea><span id="limit">0 / 48</span></div>
 <fieldset id="scope"><legend class="sr">谁可以看到这盏灯</legend>
@@ -930,7 +1042,7 @@ body.flying footer{pointer-events:none;visibility:hidden}
 <button id="save" class="pill gold">保存海报</button>
 <button id="shareImage" class="pill glass">分享海报</button>
 </div>
-<button id="variant">抽星愿签</button><button id="webLink">复制网站链接</button>
+<button id="variant">抽新年签</button><button id="webLink">复制网站链接</button>
 <input readonly id="copyField" aria-label="网站链接" hidden>
 <p class="aux" role="status" id="feedback"></p>
 </dialog>
@@ -1503,9 +1615,10 @@ const nights=[
  {name:'落霞粉',colors:['#150e31','#382454','#73396b','#aa5473','#fc876d','#ffda8a'],water:['#764061','#41274c','#130d26']},
  {name:'月光蓝',colors:['#030920','#0e2047','#233e76','#586198','#c08394','#ffc18b'],water:['#363d66','#1d3259','#060e27']}
  ,{name:'紫藤月湾',colors:['#100e32','#212059','#464994','#8c77b0','#f19c9c','#ffe7af'],water:['#615285','#213564','#0d1238']}
+ ,{name:'灯塔海岸',colors:['#110b2e','#261537','#582442','#a83b4b','#ff8a59','#ffdda1'],water:['#7f3e53','#35264b','#0a152d']}
 ];
-let night=3;
-try{const key=localStorage.getItem('night7');if(['0','1','2','3'].includes(key))night=Number(key)}catch{}
+let night=4;
+try{const key=localStorage.getItem('night7');if(['0','1','2','3','4'].includes(key))night=Number(key)}catch{}
 function aurora(c,w,h,field){
  c.save();c.globalCompositeOperation='screen';
  const n=Math.min(1200,Math.ceil(w)),dx=w/n;
@@ -1580,6 +1693,7 @@ function scenery(c,w,h,card=false,look=night,bank=true){
  c.drawImage(fog,0,0,w,base);
  if(look===0)aurora(c,w,base,field);else if(look===1)glow(c,w*.83,base*.83,w*.5,'#ff996b87',h/w*.5);
  if(look===3)violet10(c,w,base,field);
+ if(look===4){glow(c,w*.78,base*.42,w*.45,'#1d4a994d',h/w*.84);glow(c,w*.48,base*.86,w*.55,'#ff94564d',h/w*.39)}
  c.save();c.globalCompositeOperation='lighter';
  for(let i=0;i<Math.min(5200,1800*w*h/800000+700);i++){
    const x=rand()*w,y=R(0,base*.95),s=rand()**5,r=(.28+s*.71)*Math.max(.75,u);
@@ -1689,6 +1803,7 @@ function scenery(c,w,h,card=false,look=night,bank=true){
    fill(c,rand()*w,y,R(2,17)*u,.65*u,pick(['#030f2c88','#849dff52','#0f204399','#99bded34']))
  }
  if(bank){shore(c,w,h,u,rand);meadow9(c,w,h);if(look===3)vines10(c,w,h,card)}
+ if(bank&&look===4)eve11(c,w,h,card);
 }
 function shore(c,w,h,u,rand){
  const ground=x=>h*(.934-.032*Math.cos((x/w-.5)*7)-.08*Math.pow(Math.abs(x/w-.5)*2,5))+(Math.sin(x/u*.04)*1.5+Math.sin(x/u*.02)*1.9)*u;
@@ -1847,7 +1962,7 @@ function meteors(c,t){
 function skyMode(on){
  if(flight||theater)return;
  endPen();immersive=on;stage.classList.toggle('quiet',on);$('leaveSky').hidden=!on;
- if(on){showerStart=performance.now();$('leaveSky').focus({preventScroll:true})}
+ if(on){fx11('wish');showerStart=performance.now();$('leaveSky').focus({preventScroll:true})}
  else{$('moon').focus({preventScroll:true})}
  $('status').textContent=on?'流星雨，按返回或 Esc 退出':'已返回星空';
  start()
@@ -1877,6 +1992,7 @@ function floating(c,w,h,t,card=false){
  [[.537,.627,53,-.18],[.935,.561,38,.23],[.079,.658,41,-.18],[.21,.715,16,.05],[.78,.618,33,.15],[.69,.693,18,-.24],[.863,.57,14,.15],[.563,.214,22,.18],[.62,.618,14,-.17],[.343,.681,21,.14],[.132,.186,18,.16]];
  let i=0;lampPoints.length=0;
  for(let [x,y,size,a] of lamps){
+  if(night===4&&((small&&(x===.115||x===.88||x===.047))||(!small&&x<.16)))continue;
   let f=++i*13.4+t*.00046;
   const px=x*w+Math.sin(f)*6*u,py=y*h+Math.cos(f*.84)*11*u;
   if(i===1&&t>0&&t<4900){
@@ -1907,40 +2023,129 @@ function resize(){
  twinkles=Array.from({length:Math.round(Math.min(240,w*h/4600))},()=>[rand()*w,rand()*h*.84,.6+rand()**3*1.4,rand()*tau]);
  render(performance.now())
 }
-let sound=false,audioCtx,noiseBuffer;
-$('sound').onclick=async()=>{
- try{
-   if(!audioCtx){
-    audioCtx=new (window.AudioContext||window.webkitAudioContext)();
-    noiseBuffer=audioCtx.createBuffer(1,audioCtx.sampleRate*2,audioCtx.sampleRate);
-    const b=noiseBuffer.getChannelData(0);
-    for(let i=0;i<b.length;i++)b[i]=Math.random()*2-1
-   }
-   if(!sound)await audioCtx.resume();else await audioCtx.suspend();
-   sound=!sound;
-   $('waves').setAttribute('d',sound?'M16 8a6 6 0 010 8M19 5a10 10 0 010 14':'M16 10l5 5m0-5-5 5');
-   $('sound').setAttribute('aria-pressed',String(sound));
-   $('sound').title=sound?'关闭烟花音效':'开启烟花音效';$('sound').setAttribute('aria-label',$('sound').title);
-   if(sound)emit(.77*w,.25*h,1,1)
- }catch{notice('当前浏览器无法播放音效')}
-};
-function boom(){
- if(!sound||document.hidden)return;
- const ac=audioCtx,now=ac.currentTime;
- for(let j=0;j<2;j++){
-   let src=ac.createBufferSource(),g=ac.createGain(),f=ac.createBiquadFilter(),at=now+.075+j*.13;
-   src.buffer=noiseBuffer;f.type='lowpass';f.frequency.setValueAtTime(j?4600:365,at);f.frequency.exponentialRampToValueAtTime(j?670:50,at+.42);
-   g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(j?.043:.53,at+.009);g.gain.exponentialRampToValueAtTime(.0001,at+1.36);
-   src.connect(f).connect(g).connect(ac.destination);src.start(at);src.stop(at+1.39)
+let sound=false,audioCtx,noiseBuffer,bus11,master11;
+const fired11=new Map();
+function setup11(){
+ const ac=audioCtx;
+ if(!noiseBuffer){
+ noiseBuffer=ac.createBuffer(1,ac.sampleRate*2,ac.sampleRate);
+ const b=noiseBuffer.getChannelData(0);
+ for(let i=0;i<b.length;i++)b[i]=Math.random()*2-1;
+ }
+ const guard=ac.createDynamicsCompressor();
+ guard.threshold.value=-17;guard.knee.value=9;guard.ratio.value=6;guard.attack.value=.003;guard.release.value=.18;
+ master11=ac.createGain();master11.gain.value=.86;
+ guard.connect(master11).connect(ac.destination);bus11=guard
+}
+// All spatial cues share a soft limiter. Short transients stay out of each other's way.
+function voice11(key,pan,delay=0,rest=.065){
+ const ac=audioCtx;
+ if(!sound||document.hidden||!bus11)return;
+ const t=ac.currentTime+delay;
+ if(fired11.has(key)&&t-fired11.get(key)<rest)return;
+ fired11.set(key,t);
+ return (f,end,level,len,dt=0,attack=.005,filter='')=>{
+  const time=t+dt,g=ac.createGain(),src=filter?ac.createBufferSource():ac.createOscillator();
+  let node=src;
+  if(filter){src.buffer=noiseBuffer;node=ac.createBiquadFilter();node.type=filter;node.Q.value=.69;src.connect(node)}
+  node.frequency.setValueAtTime(f,time);node.frequency.exponentialRampToValueAtTime(end,time+len*.79);
+  g.gain.setValueAtTime(0,time);g.gain.linearRampToValueAtTime(level,time+attack);
+  g.gain.exponentialRampToValueAtTime(.00008,time+len);
+  node.connect(g);
+  if(pan&&ac.createStereoPanner){const p=ac.createStereoPanner();p.pan.value=pan;g.connect(p).connect(bus11)}
+  else g.connect(bus11);
+  if(filter)src.start(time,Math.random()*.34);else src.start(time);
+  src.stop(time+len+.012)
  }
 }
+function boom(x=.5,delay=0){
+ const v=voice11('burst',(x-.5)*.92,delay+.058,.155);
+ if(!v)return;
+ const pitch=.9+Math.random()*.24;
+ v(135*pitch,41,.139,.58,0,.009);
+ v(1520,92,.39,.93,0,.006,'lowpass');
+ v(560,175,.17,1.22,.113,.048,'lowpass');
+ for(let i=0;i<10;i++)v(2400+Math.random()*3150,1390,(10-i)*.004,.045+Math.random()*.105,.103+i*.047+Math.random()*.044,.002,'bandpass')
+}
+function fx11(key,n=0,delay=0){
+ const side=key==='left'?-.54:key==='right'?.54:key==='stone'?(n%2?.17:-.17):0;
+ const v=voice11(key,side,delay,key==='stone'?.04:key==='win'?.23:.062);
+ if(!v)return;
+ function glass(f,a,d,t=0){
+  v(f,f*.999,a,d,t);v(f*2.006,f*2.003,a*.31,d*.51,t,.003);v(f*3.86,f*3.84,a*.094,d*.245,t,.002)
+ }
+ switch(key){
+ case 'launch':v(620,2550,.073,.65,0,.14,'bandpass');v(410,1020,.029,.65,0,.16);break;
+ case 'beacon':glass(329.63,.116,1.55);glass(493.88,.061,1.32,.07);v(420,1360,.064,1.1,0,.23,'bandpass');break;
+ case 'win':glass(659.25,.072,1.14,.075);glass(987.77,.049,.84,.155);break;
+ case 'wish':v(320,2540,.084,1.38,0,.28,'bandpass');glass(739.99,.057,1.29,.14);break;
+ case 'paper':v(3100,790,.091,.27,0,.029,'bandpass');glass(932.3,.039,.52,.14);break;
+ case 'stone':{const f=374+n*28;v(f,f*2.14,.099,.118,0,.004);v(1770,461,.139,.214,.007,.009,'lowpass');break}
+ case 'left':case 'right':glass(key==='left'?440:659.25,.094,.48);break;
+ case 'star':glass([783.99,880,987.77,1174.66,1318.51][n%5],.068,.43);break;
+ case 'miss':v(278,165,.066,.136);break;
+ case 'mirror':v(1050,752,.044,.072);v(876,878,.05,.18,.028);break;
+ case 'bell':glass(587.33,.095,.97);break
+ }
+}
+function quiet11(){
+ if(!master11)return;
+ const out=master11;
+ out.gain.setTargetAtTime(0,audioCtx.currentTime,.009);
+ setTimeout(()=>out.disconnect(),95);master11=bus11=null;fired11.clear()
+}
+$('sound').onclick=async()=>{
+ const btn=$('sound');btn.disabled=true;
+ try{
+  if(!sound){
+   if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+   await audioCtx.resume();setup11();sound=true;fx11('bell')
+  }else{sound=false;quiet11()}
+  $('waves').setAttribute('d',sound?'M16 8a6 6 0 010 8M19 5a10 10 0 010 14':'M16 10l5 5m0-5-5 5');
+  btn.setAttribute('aria-pressed',String(sound));btn.title=sound?'关闭音效':'开启音效';btn.setAttribute('aria-label',btn.title);
+  $('status').textContent=sound?'已开启音效':'已静音'
+ }catch{notice('当前浏览器无法播放音效')}finally{btn.disabled=false}
+};
+document.addEventListener('visibilitychange',()=>{
+ if(!sound)return;
+ if(document.hidden)quiet11();else if(!master11)setup11()
+});
+document.addEventListener('pointerdown',()=>{
+ if(sound&&audioCtx.state!=='running')audioCtx.resume().catch(()=>{})
+},{passive:true});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 const rockets=[];
 function launchRiver(x,y){
  const right=x>w*.5,tx=clamp(x/w+(right ? .072 : -.072),right ? .72 : .09,right ? .91 : .28);
  const tone=theater?theater.tone:Math.floor(Math.random()*4),ty=random(.145,.29);
  if(reduced.matches){emit(tx*w,h*ty,tone,1.28);return}
  if(rockets.length>=5)rockets.shift();
- rockets.push({x:x/w,y:clamp(y/h,.811,.91),tx,ty,tone,t:performance.now(),duration:random(715,960)});
+ fx11('launch');rockets.push({x:x/w,y:clamp(y/h,.811,.91),tx,ty,tone,t:performance.now(),duration:random(715,960)});
  $('status').textContent='烟花从江面升起'
 }
 function waterLight(c,t){
@@ -2008,13 +2213,13 @@ function riverFrame(c,t){
 }
 function emit(x,y,type=Math.floor(Math.random()*4),scale=1){
  const r=Math.min(w*.16,h*.225)*scale,now=performance.now(),list=[];
- if(reduced.matches){boom();bloom(ctx,x,y,r,type,Math.floor(now));setTimeout(()=>render(performance.now()),980);return}
+ if(reduced.matches){boom(x/w);bloom(ctx,x,y,r,type,Math.floor(now));setTimeout(()=>render(performance.now()),980);return}
  for(let i=0;i<108;i++){
    const a=i*2.4,s=Math.sqrt(Math.random())*random(.74,1.17);
    list.push([Math.cos(a)*r*s,Math.sin(a)*r*s,random(.65,1.27),random(.68,1.52),Math.random()*tau])
  }
  if(bursts.length>=9)bursts.shift();
- bursts.push({x,y,type,r,list,now});boom()
+ bursts.push({x,y,type,r,list,now});boom(x/w)
 }
 function animateBurst(c,b,t){
  const age=(t-b.now)/1000;
@@ -2301,7 +2506,7 @@ $('form').onsubmit=async e=>{
   setSending(false)
  }
  published=pub;ticket=null;rockets.length=0;wish=body;words.value='';write.close();
- flight={start:performance.now()};$('center').inert=true;document.body.classList.add('flying');endPen();hearts.length=ink.length=0;
+ fx11('wish');flight={start:performance.now()};$('center').inert=true;document.body.classList.add('flying');endPen();hearts.length=ink.length=0;
  $('status').textContent=pub?'已公开到心愿墙':'心愿灯已放飞';
  if(reduced.matches)finishFlight();else start()
 };
@@ -2484,7 +2689,7 @@ function finishFlight(){
 }
 const publicURL='https://djh6668.github.io/starlit-wishes-2027/';
 // A shareable greeting lives in the URL fragment only after an explicit choice.
-const invite=$('invite'),sceneBase=publicURL+'?v=10';
+const invite=$('invite'),sceneBase=publicURL+'?v=11';
 let linkTarget=publicURL;
 function sceneLink({text,tone}){
  const bytes=encodeURIComponent(text).replace(/%([0-9A-F]{2})/g,(_,hex)=>String.fromCharCode(parseInt(hex,16)));
@@ -2539,7 +2744,7 @@ const slips=[
 let deck=[],slip=null,posterMode='greeting',posterId=0;
 function drawSlip(){
  if(flight)return;
- if(!deck.length){
+ fx11('paper');if(!deck.length){
   deck=slips.slice();
   for(let i=deck.length-1;i;i--){
     const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]
@@ -2547,7 +2752,7 @@ function drawSlip(){
   if(deck[deck.length-1]===slip)deck.reverse()
  }
  slip=deck.pop();openShare('slip');
- $('status').textContent='星愿签，'+slip.join('')
+ $('status').textContent='新年签，'+slip.join('')
 }
 $('draw').onclick=drawSlip;
 $('variant').onclick=()=>{
@@ -2570,7 +2775,7 @@ function makePoster(matrix=qr){
    const x=540+sign*width;
    line(c,x,521,x+sign*94,521,1.5,'#ffdfa589');sparkle(c,x,521,11)
  }
-  drawText(c,posterMode==='pair'?'双 星 合 拍':posterMode==='letter'?'纸 船 来 信':art?'我 的 星 座':game?'接 住 星 光':skyMessage?'烟 花 寄 语':signed?'星 愿 签':personal?'我 的 心 愿':'向 星 空 许 愿',540,523,820,signed||skyMessage?51:58);
+  drawText(c,posterMode==='pair'?'双 星 合 拍':posterMode==='letter'?'纸 船 来 信':art?'我 的 星 座':game?'接 住 星 光':skyMessage?'烟 花 寄 语':signed?'新 年 签':personal?'我 的 心 愿':'新 年 快 乐',540,523,820,signed||skyMessage?51:58);
  if(posterMode==='pair')garden9.poster(c);else if(posterMode==='letter'){
    paperBoat(c,540,628,136,0);drawText(c,letter8[0],540,717,810,47);
    drawText(c,letter8[1],540,877,845,41);drawText(c,'—— '+letter8[2],540,1062,765,35,'#ffe6b4')
@@ -2578,7 +2783,7 @@ function makePoster(matrix=qr){
  else if(game){
   glow(c,540,764,385,'#ffbe6724');
   drawText(c,String(score),540,738,660,227,'#ffe6a5','Georgia,serif');
-  drawText(c,'15 秒，接住了 '+score+' 颗星',540,940,855,50)
+  drawText(c,rains11[stage10]+' · '+(stage10===4?'最长连击 ':'接住了 ')+score+' 颗星',540,940,855,44)
  }else if(skyMessage){
   const art=letterArt(theater.text,theater.tone,865,370,true);
   paintMessage(c,art,540,791,theater.tone,3.6)
@@ -2591,11 +2796,11 @@ function makePoster(matrix=qr){
   drawText(c,'星',0,-17,36,30);drawText(c,'愿',0,17,36,30);c.restore();
   drawText(c,a,540,862,890,49);drawText(c,b,540,937,890,49)
  }else{
-  lantern(c,540,681,135,-.09);
+  if(personal)lantern(c,540,681,135,-.09);else drawText(c,'2 0 2 7',540,682,775,112,'#ffe09d','Georgia,serif');
   if(personal)drawText(c,wish,540,883,865,48);
   else{
-   drawText(c,'愿你抬头时，有星光，',540,835,870,51);
-   drawText(c,'回头时，有人等。',540,918,870,51)
+   drawText(c,'愿新的一年，',540,835,870,51);
+   drawText(c,'所念皆有回响，所行皆坦途。',540,918,870,51)
   }
  }
  const linked=matrix!==qr;
@@ -2604,7 +2809,7 @@ function makePoster(matrix=qr){
  fill(c,x,y,side,side,'#fff9e9');
  matrix.forEach((row,j)=>{for(let i=0;i<n;i++)if(row[i]==='1')fill(c,x+(i+4)*s,y+(j+4)*s,s,s,'#08132a')});
  drawText(c,'星 愿 之 夜',192,1483,350,42);
- drawText(c,linked?'扫码看这场烟花':skyMessage?'扫码写下烟花寄语':signed?'扫码抽一支星愿签':'扫码一起放飞心愿',200,1545,370,32,'#ffe5b6','sans-serif');
+ drawText(c,linked?'扫码看这场烟花':skyMessage?'扫码写下烟花寄语':signed?'扫码抽一支新年签':'扫码一起放飞心愿',200,1545,370,32,'#ffe5b6','sans-serif');
  return pic
 }
 function openShare(mode='greeting',include=false){
@@ -2625,16 +2830,16 @@ function openShare(mode='greeting',include=false){
  share.classList.toggle('inviting',canInvite);
  const pic=makePoster(matrix);
  $('poster').src=pic.toDataURL('image/png');$('feedback').textContent='';$('copyField').value='';$('copyField').hidden=true;
- $('shareTitle').textContent=signed?'星愿签 · '+slip[0]:personal?'心愿已放飞':'分享星愿之夜';
+ $('shareTitle').textContent=signed?'新年签 · '+slip[0]:personal?'心愿已放飞':'分享星愿之夜';
  $('caption').textContent=personal?'海报含心愿，复制链接不会带上心愿。':signed?slip[1]+slip[2]:'长按保存海报，邀朋友扫码许愿。';
-  $('poster').alt=signed?'星愿签，'+slip.join(''):personal?'我的心愿，'+wish:'愿你抬头时，有星光，回头时，有人等。';
+  $('poster').alt=signed?'新年签，'+slip.join(''):personal?'我的心愿，'+wish:'2027 新年快乐，愿新的一年，所念皆有回响，所行皆坦途。';
  $('seeWall').hidden=!(published&&personal);
  if(published&&personal){
   $('shareTitle').textContent='已公开放飞';
   $('caption').textContent='所有人可见，海报上也写有你的心愿。'
  }
  if(mode==='greeting'&&published&&!theater)$('caption').textContent='海报未显示心愿，已公开的心愿仍在墙上。';
- $('variant').textContent=signed?'再抽一签':personal?'隐藏心愿':wish?'显示心愿':'抽星愿签';
+ $('variant').textContent=signed?'再抽一签':personal?'隐藏心愿':wish?'显示心愿':'抽新年签';
  if(theater){
   $('variant').textContent=mode==='sky'?'隐藏寄语':'显示寄语';
   if(mode==='sky'){
@@ -2646,16 +2851,16 @@ function openShare(mode='greeting',include=false){
  const creation=mode==='art'||mode==='score';
  $('variant').hidden=creation;
  if(creation){
-  $('shareTitle').textContent=mode==='art'?'我的星座':'接住了 '+score+' 颗星';
+  $('shareTitle').textContent=mode==='art'?'我的星座':'接星星 · '+score+' 颗星';
   $('caption').textContent='海报含'+(mode==='art'?'星座图':'本局成绩')+'，链接和二维码只打开首页。';
-  $('poster').alt=mode==='art'?'用 '+points.length+' 颗星画出的星座':'15 秒内接住了 '+score+' 颗星'
+  $('poster').alt=mode==='art'?(reflect11?'镜像星座':'我的星座'):'接星星 · '+rains11[stage10]+'，'+score+' 颗星'
  }
  if(mode==='letter'){
   $('shareTitle').textContent='纸船来信';$('caption').textContent='海报印有信件正文。扫码和链接只打开首页。';
   $('poster').alt=letter8.join('，');$('variant').hidden=true
  }
  if(mode==='pair'){
-  $('shareTitle').textContent='双星合拍';$('caption').textContent='海报印有日期和时间差，扫码和链接只打开首页。';
+  $('shareTitle').textContent='双星合拍';$('caption').textContent='海报印有日期和本关结果，扫码和链接只打开首页。';
   $('poster').alt='双星合拍，'+count8.textContent;$('variant').hidden=true
  }
  $('webLink').textContent=linked?'复制烟花链接':'复制网站链接';
@@ -2859,39 +3064,50 @@ function activity7(mode,index){
  if(mode){
   $('actTitle').textContent=mode==='map'?'画星座':'接星星';
   if(mode==='map'){resizeBoard();$('leavePlay').focus({preventScroll:true})}
-  else if(mode==='game')gameScreen('ready')
+  
  }else if(previous)($(previous+'7').closest('dialog')?$('more9'):$(previous+'7')).focus({preventScroll:true});
- $('play').classList.toggle('aquatic',aquatic());$('again8').hidden=!aquatic();prepare10(index);enter8();start()
+ $('play').classList.toggle('aquatic',aquatic());$('again8').hidden=!aquatic();prepare10(index);enter8();$('play').classList.toggle('rain11',mode==='game');if(mode==='game')gameScreen('ready');start()
 }
 $('map7').onclick=()=>activity7('map');
 $('game7').onclick=()=>activity7('game');
 $('leavePlay').onclick=()=>activity7('');
+let reflect11=false;
+$('reflect11').onclick=()=>{
+ reflect11=!reflect11;
+ $('reflect11').setAttribute('aria-pressed',String(reflect11));
+ $('reflect11').textContent=reflect11?'镜像开':'镜像画笔';
+ paintBoard()
+};
+function strokes11(){return reflect11?[points,points.map(([a,b])=>[-a,b])]:[points]}
 function plot(c,x,y,width,height,poster=false){
  const r=Math.min(width,height),scale=poster?1.8:1;
  const screen=([a,b])=>[x+width/2+a*r,y+height/2+b*r];
- const pts=points.map(screen);
+ if(!poster&&reflect11){c.save();c.setLineDash([3,7]);line(c,x+width/2,y,x+width/2,y+height,1,'#ffe7ba7c');c.restore()}
+ for(const [mirror,strokePts] of strokes11().entries()){
+ const pts=strokePts.map(screen);
  c.save();c.globalCompositeOperation='lighter';c.lineCap='round';
  for(let i=1;i<pts.length;i++){
   line(c,...pts[i-1],...pts[i],5*scale,'#ffc27023');
-  line(c,...pts[i-1],...pts[i],1.4*scale,'#ffe3afcc')
+  line(c,...pts[i-1],...pts[i],1.4*scale,mirror?'#93e5ffdc':'#ffe3afcc')
  }
  for(let i=0;i<pts.length;i++){
   const [px,py]=pts[i],big=i===0||i===pts.length-1;
-  glow(c,px,py,(big?31:19)*scale,'#ffb94096');
+  glow(c,px,py,(big?31:19)*scale,mirror?'#46abffb0':'#ffb94096');
   sparkle(c,px,py,scale*(big?14:7+i%4));
   dot(c,px,py,scale*2.5,'#fffada')
  }
- if(!poster&&artCursor){
+ if(!poster&&artCursor&&!mirror){
   c.beginPath();c.arc(...screen(artCursor),11,0,tau);c.strokeStyle='#fff';c.lineWidth=1.4;c.stroke()
  }
  c.restore()
+ }
 }
 function paintBoard(){
  const c=board.getContext('2d'),W=board.clientWidth,H=board.clientHeight;
  c.clearRect(0,0,W,H);plot(c,0,0,W,H);
  $('artCount').textContent=points.length+' / 48';
  $('artCard').disabled=points.length<2;$('clearArt').disabled=!points.length;$('undoArt').disabled=!history7.length;
- $('artHint').textContent=points.length>=48?'已画满 48 颗星，可以撤销或存海报':points.length===1?'再点一处，把两颗星连起来':points.length?'轻点继续连线，靠近第一颗星就能闭合':'轻点连星，或用手指画出一条星轨';
+ $('paintHint11').textContent=points.length>=48?'已画满 48 颗星，可以撤销或存海报':points.length===1?'再点一处，把两颗星连起来':points.length?'轻点继续连线，靠近第一颗星就能闭合':'轻点连星，滑动画星轨';
  $('exampleArt').lastElementChild.textContent=points.length?'换个图案':'试个图案'
 }
 function resizeBoard(){
@@ -2913,7 +3129,7 @@ function place7(pt,drag=false){
  if(prev&&dist(prev)<(drag?clamp(s*.085,24,46):9))return;
  if(points.length>=3&&dist(points[0])<19)pt=points[0];
  if(prev&&dist(prev)<7)return;
- remember7();points.push(pt);paintBoard()
+ fx11('star',points.length);remember7();points.push(pt);paintBoard()
 }
 function track7(e,drag){
  const b=board.getBoundingClientRect(),s=Math.min(b.width,b.height);
@@ -2946,7 +3162,7 @@ $('exampleArt').onclick=()=>{
 };
 $('artCard').onclick=()=>{if(points.length>=2)openShare('art')};
 function plotCard(c){
- const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),xl=Math.min(...xs),xr=Math.max(...xs),yt=Math.min(...ys),yb=Math.max(...ys);
+ const xs=strokes11().flat().map(p=>p[0]),ys=points.map(p=>p[1]),xl=Math.min(...xs),xr=Math.max(...xs),yt=Math.min(...ys),yb=Math.max(...ys);
  const size=Math.min(770/Math.max(.2,xr-xl),405/Math.max(.2,yb-yt));
  plot(c,540-(1+xl+xr)*size/2,811-(1+yt+yb)*size/2,size,size,true)
 }
@@ -2957,19 +3173,76 @@ let phase='',score=0,spent=0,start7=0,stars=[],loop7=0;
 function stopRound(){
  cancelAnimationFrame(loop7);loop7=0;stars=[];field7.replaceChildren();phase=''
 }
+const rains11=['初雪拾星','金星雨','逐星序','晨昏交替','连星成串','新年快乐'];
+const goals11=[5,6,8,8,6,8],limits11=[15,18,20,20,22,25];
+let chain11=0,role11=0;
 function gameScreen(state){
  phase=state;
- const live=phase==='live',done=phase==='done',paused=phase==='pause';
+ const live=state==='live',done=state==='done',paused=state==='pause',goal=goals11[stage10];
+ const title=['接住星雨','认准金星','找下一颗','金蓝交替','一气呵成','拼出祝福'][stage10];
+ const rules=['点任意星星，接住 5 颗就过关。','只点金色五角星，避开蓝色菱星。','从 1 开始，依次点到 8。','从金色五角星开始，交替点金星和蓝菱。','连续点对 6 颗带光圈的星。点错会断开。','依次点「新 年 快 乐」，把祝福拼两遍。'][stage10];
  $('gameWelcome').hidden=live;field7.hidden=$('gameStats').hidden=$('pauseGame').hidden=!live;
- if(live){$('pauseGame').focus({preventScroll:true});return}
+ $('goal11').textContent=goal;
+ count8.textContent=limits11[stage10]+' 秒';
+ if(live){$('pauseGame').focus({preventScroll:true});cue11();return}
  $('scoreCard').hidden=!done;
- $('result7').textContent=done?'接住了 '+score+' 颗星':paused?'星雨已暂停':'接住这场星雨';
- $('gameHint').textContent=done?(score?'把今晚的星光，装进一张海报。':'点亮发光的星星就能得分。'):paused?'还剩 '+Math.ceil((15000-spent)/1000)+' 秒，已接住 '+score+' 颗星。':'15 秒内，点一下发光的星星就能接住它。';
+ const pass=done&&score>=goal;
+ $('result7').textContent=done?(pass?'星光满载':'还差 '+(goal-score)+' 颗'):paused?'星雨已暂停':title;
+ $('gameHint').textContent=done?(stage10===4?'最长连击 ':'接住了 ')+score+' 颗星':rules;
  $('run7').textContent=done?'再玩一次':paused?'继续接星':'开始接星';
+ tip8.textContent=done?'再试一次，追上星光':paused?'还剩 '+Math.ceil(limits11[stage10]-spent/1000)+' 秒':'本关目标 '+goal+' 颗星';
+ if(pass)clear10('接到新年的星光了',score);
  $('run7').focus({preventScroll:true})
 }
+function cue11(wrong=false){
+ const cols=['金色五角星','蓝色菱星'],label=['新','年','快','乐'];
+ const q=stage10===2?score+1:stage10===5?label[score%4]:null;
+ const clue=['轻触星星，或按数字键 1 至 4','只接金色五角星','下一颗是 '+q,'下一颗是'+cols[score%2],'点亮光圈 · 连击 '+chain11+' / 6','找到「'+q+'」字星'][stage10];
+ tip8.textContent=(wrong?'再试试，':'')+clue;
+ for(const s of stars){
+  const idx=(s.lane-role11+4)%4;
+  const blue=(stage10===1||stage10===3)&&idx%2===1;
+  const text=stage10===2?String(score+idx+1):stage10===5?label[(score+idx)%4]:'';
+  s.good=stage10===0||(stage10===1?!blue:stage10===3?blue===!!(score%2):idx===0);
+  const el=s.el,icon=blue?'菱星':stage10===4&&s.good?'光圈星':'金星';
+  el.classList.toggle('cool11',blue);el.classList.toggle('target11',stage10===4&&s.good);
+  el.lastElementChild.textContent=text;
+  el.setAttribute('aria-label','第'+(s.lane+1)+'列 '+(text||icon))
+ }
+}
+function catchStar(star){
+ if(phase!=='live')return;
+ const now=spent+performance.now()-start7;
+ if(now>=limits11[stage10]*1000||now-star.last<165)return;
+ star.last=now;
+ const good=star.good;fx11(good?'star':'miss',stage10===4?chain11:score);
+ if(good){
+  if(stage10===4)score=Math.max(score,++chain11);else score++;
+  $('caught').textContent=score;
+  role11=(role11+1+Math.floor(Math.random()*3))%4
+ }else chain11=0;
+ if(!reduced.matches){
+  const label=el5('span','plus7',good?'+1':'×');label.setAttribute('aria-hidden','true');
+  label.style.left=star.el.style.left;label.style.top=star.el.style.top;field7.append(label);setTimeout(()=>label.remove(),680)
+ }
+ if(good){fall7(star,now);locate7(star,now)}
+ cue11(!good)
+}
+addEventListener('keydown',e=>{
+ if(activity==='game'&&!e.repeat&&phase==='live'&&/^[1-4]$/.test(e.key)&&!document.querySelector('dialog[open]'))catchStar(stars[Number(e.key)-1])
+});
+
+
+
+
+
+
+
+
+
+
 function fall7(star,now,initial=false){
- star.born=now;star.span=random(2050,3200);
+ star.born=now;star.span=random(2500,3600)-stage10*75;
  star.first=initial?random(.04,.64):0;
  star.fixed=random(.06,.91);star.x=random(.36,.64)
 }
@@ -2979,39 +3252,39 @@ function locate7(star,now){
  if(p>=1&&!reduced.matches){fall7(star,now);p=0}
  // Each star gets a lane so the targets stay distinct on small phones.
  el.style.left=(lane+star.x)*100/stars.length+'%';
- el.style.top='calc(38px + (100% - 76px) * '+(reduced.matches?fixed:p)+')'
+ el.style.top='calc(38px + (100% - 76px) * '+(reduced.matches?star.fixed:p)+')'
 }
 function tick7(){
  if(phase!=='live')return;
  const now=spent+performance.now()-start7;
- if(now>=15000){stopRound();gameScreen('done');return}
- const secs=String(Math.ceil((15000-now)/1000));if($('seconds').textContent!==secs)$('seconds').textContent=secs;
- $('timeLine').style.transform='scaleX('+(1-now/15000)+')';
+ if(now>=(limits11[stage10]*1000)){stopRound();gameScreen('done');return}
+ const secs=String(Math.ceil(((limits11[stage10]*1000)-now)/1000));if($('seconds').textContent!==secs)$('seconds').textContent=secs;
+ $('timeLine').style.transform='scaleX('+(1-now/(limits11[stage10]*1000))+')';
  if(!reduced.matches)for(const star of stars)locate7(star,now);
  loop7=requestAnimationFrame(tick7)
 }
 function pause7(){
  if(phase!=='live')return;
  spent+=performance.now()-start7;
- cancelAnimationFrame(loop7);if(spent>=15000){stopRound();gameScreen('done')}else gameScreen('pause')
+ cancelAnimationFrame(loop7);if(spent>=(limits11[stage10]*1000)){stopRound();gameScreen('done')}else gameScreen('pause')
 }
-function catchStar(star){
- if(phase!=='live')return;
- const now=spent+performance.now()-start7;
- if(now>=15000||now-star.last<180)return;
- star.last=now;$('caught').textContent=String(++score);
- if(!reduced.matches){
-  const label=el5('span','plus7','+1');label.setAttribute('aria-hidden','true');
-  label.style.left=star.el.style.left;label.style.top=star.el.style.top;field7.append(label);setTimeout(()=>label.remove(),680)
- }
- fall7(star,now);locate7(star,now)
-}
+
+
+
+
+
+
+
+
+
+
+
 $('run7').onclick=()=>{
  if(phase!=='pause'){
-  stopRound();score=spent=0;$('caught').textContent='0';
+  prepare10(stage10);stopRound();chain11=0;role11=0;score=spent=0;$('caught').textContent='0';
   for(let lane=0;lane<4;lane++){
    const el=el5('button','drop7');el.setAttribute('aria-label','接住第'+(lane+1)+'列星星');
-   el.innerHTML='<svg viewBox="0 0 80 80" aria-hidden="true"><use href="#gem7"/></svg>';
+   el.innerHTML='<svg viewBox="0 0 80 80" aria-hidden="true"><use href="#gem7"/></svg><svg class="diamond11" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 4 70 40 40 76 10 40Z" fill="#67deff" stroke="#cffcff" stroke-width="3"/><path d="M40 4 40 76 10 40Z" fill="#ccfafc"/></svg><strong></strong>';
    const star={el,lane,last:-1000};stars.push(star);field7.append(el);fall7(star,0,true);
    if(window.PointerEvent)el.onpointerdown=e=>{if(e.button===0)catchStar(star)};
    el.onclick=e=>{if(!window.PointerEvent||e.detail===0)catchStar(star)}
@@ -3026,6 +3299,112 @@ $('scoreCard').onclick=()=>{if(phase==='done')openShare('score')};
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause7()});
 addEventListener('pagehide',pause7);
 
+// Lacquer, silk and a hanging tassel, painted at the size of the scene.
+function lucky11(c,x,y,r,tilt=0){
+ c.save();c.translate(x,y);c.scale(r/50,r/50);c.rotate(tilt);
+ const gold='#ffe5a1',deep='#6c1329';
+ line(c,0,-640,0,44,1.65,'#dea659');
+ for(const d of [-70,-57,47,62])dot(c,0,d,3.8,d===47?'#fb3e21':gold);
+ shape(c,'M0 46L7 53 0 60-7 53Z','#d9311f','#ffe5a1',1.4);
+ for(let j=-4;j<=4;j++)line(c,j*.94,69,j*1.55+3,107-Math.abs(j),1.64,j%2?'#fe4d21':'#ce2720');
+ fill(c,-5,65,10,6,'#f9b34b');
+ glow(c,0,0,94,'#f350273b');
+ const red=grad(c,-40,80,[0,'#b50f22',.24,'#f53524',.58,'#fd6527',.87,'#d31c21',1,'#8b1322']);
+ shape(c,'M0-40C-70-43-71 42 0 40C71 42 70-43 0-40',red,'#ffa542',1.35);
+ glow(c,0,0,45,'#ffb83fca');
+ for(const d of [-1,1]){
+  c.save();c.scale(d,1);
+  shape(c,'M8-39C37-39 40 37 8 39M14-39C60-34 56 34 14 39',null,'#ffcd618f',1.22);
+  shape(c,'M24-36Q66-11 38 27Q60-12 24-36',deep);
+  c.restore()
+ }
+ for(const d of [-1,1]){
+  fill(c,-17,38*d-4,34,8,'#bb4720');fill(c,-17,38*d-3,34,2,gold);
+  fill(c,-19,38*d+3,38,1.6,'#ffcf6d');
+  c.save();c.scale(1,d);shape(c,'M-42-24Q0-34 42-24',null,'#ffcf78',1.6);c.restore()
+ }
+ shape(c,'M-24 0L0-24 24 0 0 24Z','#b41522ab',gold,1.2);
+ c.fillStyle=gold;c.textAlign='center';c.textBaseline='middle';c.font='bold 25px KaiTi,STKaiti,SimSun,serif';c.fillText('福',0,1);
+ c.restore()
+}
+function headland11(W,H){
+ const s=Math.min(H/760,W/510,2),x=W*(W/H<1.1?.131:.151),y=.821*H;
+ return {x,y,s,light:y-94*s}
+}
+function tower11(c,x,y,s){
+ c.save();c.translate(x,y);c.scale(s,s);
+ const amber='#ffdb8d',navy='#151d37';
+ shape(c,'M-160 2L-88-5-59-18-43-13-26-21 0-20 18-19 34-12 41-15 54-4 89 4 42 8-50 6Z','#12182d','#ffc37b99',1.2);
+ shape(c,'M-98-1L-52-10-33-9-15-18 18-14 43-7-5-9-38-2Z','#49304a');
+ shape(c,'M-24-18L-15-78H14L23-18Z',grad(c,-78,65,[0,'#ffbd86',.22,'#fff2d5',.85,'#e4bca5',1,'#71556a']),'#fbdbb4',1);
+ shape(c,'M-19-51L-16-68H16L19-51ZM-23-18L-21-32H20L23-18Z','#c92d2b');
+ shape(c,'M-23-18L-15-78H1V-18Z','#180f395b');
+ for(const a of [-68,-48,-29])fill(c,5,a,4.1,7,navy);
+ fill(c,-20,-82,40,6,navy);fill(c,-21,-83,42,2,amber);
+ fill(c,-14,-103,28,20,navy);fill(c,-11,-100,22,16,'#ff9f40');
+ fill(c,-8,-99,16,14,'#fff2bf');
+ for(let j=-1;j<2;j++)line(c,j*7,-101,j*7,-84,1,navy);
+ for(let j=-3;j<=3;j++)line(c,6.5*j,-91,6.5*j,-80,.96,navy);
+ line(c,-20,-90,20,-90,1.6,navy);
+ shape(c,'M-20-102Q-6-107 0-117Q6-107 20-102Z','#bc3632','#ffcf87',1.2);
+ line(c,0,-115,0,-127,2,amber);dot(c,0,-126,2.2,amber);
+ fill(c,18,-31,23,19,'#9f746a');
+ shape(c,'M14-29L29-43 47-29Z','#a9272e',amber,.85);
+ for(let j=22;j<39;j+=10)fill(c,j,-26,5,7,amber);
+ glow(c,0,-94,45,'#fba63ab8');sparkle(c,0,-94,12);
+ for(let j=0;j<30;j++){
+  const q=j/30;
+  fill(c,-4-22*q+Math.sin(3*j)*12,11+3*j,7+(7+12*Math.sin(4*j))*q,.5+j%3*.43,j%2?'#ffc47aa9':'#fff6c69b')
+ }
+ c.restore()
+}
+function eve11(c,W,H,card){
+ const tall=W/H<=1.1,m=Math.min(W,H);
+ const {x,y,s}=headland11(W,H);
+ if(card){
+  bloom(c,W*.178,H*.182,154,1,264);bloom(c,W*.818,H*.144,123,0,332);
+  lucky11(c,92,101,45,.055);lucky11(c,W-92,87,36,-.042)
+ }else{
+  const fireworks=tall?[[.185,.232,.13,1],[.72,.16,.15,0],[.84,.659,.114,1],[.30,.697,.066,0]]:[[.493,.255,.118,0],[.877,.256,.164,1],[.798,.645,.122,0],[.094,.48,.106,1],[.481,.655,.08,4]];
+  fireworks.forEach(([u,v,size,kind],i)=>bloom(c,u*W,v*H,m*size,kind,581+i*33));
+  lucky11(c,W*(tall?.075:.057),H*(tall?.159:.219),m*(tall?.049:.041),.049);
+  lucky11(c,W*(tall?.934:.951),H*(tall?.138:.19),m*(tall?.039:.032),-.036);
+  if(!tall&&H>590){lucky11(c,W*.11,H*.159,m*.025,-.06);lucky11(c,W*.907,H*.144,m*.02,.06)}
+ }
+ tower11(c,x,y,s);
+}
+let beaconAt=-9000,beaconRound=0;
+function ignite11(){
+ if(activity||flight||theater||immersive)return;
+ beaconAt=performance.now();beaconRound++;fx11('beacon');
+ const said=['新年快乐','平安顺遂','万事胜意','所愿皆成'][beaconRound%4];
+ $('status').textContent='灯塔亮了，'+said;
+ const tag=beaconAt;
+ if(!reduced.matches)[[.16,.38,0],[.84,.27,1],[.54,.17,4],[.214,.205,1],[.75,.44,0],[.477,.26,0]].forEach(([x,y,n],i)=>{
+  setTimeout(()=>{if(tag===beaconAt&&!activity&&!immersive&&!flight&&!theater&&!document.hidden&&!document.querySelector('dialog[open]'))emit(x*w,y*h,n,1.16)},80+390*i)
+ });
+ start();
+ setTimeout(()=>{if(tag===beaconAt)start()},5560)
+}
+function beam11(c,t){
+ const a=(performance.now()-beaconAt)/1000,lit=a<5.5;
+ if(night!==4&&!lit)return;
+ const {x,y,light,s}=headland11(w,h);
+ if(night!==4)tower11(c,x,y,s);
+ const k=reduced.matches?0:t*.001;
+ c.save();c.translate(x,light);c.rotate((lit?-.48:-.143)+(lit?.32:.052)*Math.sin(k*(lit?3.28:.84)));
+ const L=w*(lit?.88:.48);
+ const g=c.createLinearGradient(0,0,L,0);g.addColorStop(0,'#fff3ba');g.addColorStop(.12,'#ffce7ccc');g.addColorStop(.68,'#ffd0914a');g.addColorStop(1,'#ffb96d00');
+ c.globalCompositeOperation='lighter';c.globalAlpha=lit?.63:.34;
+ c.beginPath();c.moveTo(0,-2);c.lineTo(L,-L*.081);c.lineTo(L,L*.081);c.lineTo(0,2);c.fillStyle=g;c.fill();
+ c.globalAlpha=lit?.96:.61;glow(c,0,0,(lit?60:26)*s,'#ffc964');sparkle(c,0,0,s*(lit?25:13));c.restore();
+ if(lit){
+  c.save();c.globalAlpha=reduced.matches?1:clamp(a*4)*clamp((5.5-a)*2.5);
+  const X=w*.5,Y=h*.692,R=Math.min(w*.24,h*.142);
+  glow(c,X,Y,R,'#66162ebc',.36);drawText(c,['新年快乐','平安顺遂','万事胜意','所愿皆成'][beaconRound%4],X,Y,R*1.65,R*.278);c.restore()
+ }
+}
+$('beacon11').onclick=$('light11').onclick=ignite11;
 // Paint the starlit hide once, then articulate the tail stock, flukes and pectoral fins.
 let hide8;
 function whaleSkin(){
@@ -3113,10 +3492,12 @@ function home8(c,t,layout=false){
  if(layout){
   function hit(id,X,Y,W,H){Object.assign($(id).style,{left:X+'px',top:Y+'px',width:W+'px',height:H+'px'})}
   hit('whaleHit',x,y,L*.82,Math.max(43,L*.255));hit('boatHit',bx,by,Math.max(55,size*1.4),Math.max(43,size*.84));
+  const loc=headland11(w,h);hit('beacon11',loc.x,loc.y-61*loc.s,Math.max(44,48*loc.s),Math.max(56,112*loc.s));
   return
  }
  summer9(c,t);stardust9(c,x,y,L,k);
  petals10(c,t);
+ beam11(c,t);
  whale(c,x+7*Math.sin(.68*k),y+L*.014*Math.sin(k),L,.135+.042*Math.sin(k),k);
  paperBoat(c,bx,by,size,reduced.matches?0:t)
 }
@@ -3134,7 +3515,7 @@ function enter8(){
  $('again8').textContent=voyage?'重来':'投一颗';
  if(voyage)newVoyage();
  else{
-  count8.textContent='0 跳';tip8.textContent='在水面横划后松手，越快跳得越远';
+  setupSkip11();
   makeLake()
  }
  sea.focus({preventScroll:true})
@@ -3167,7 +3548,7 @@ function chart10(c,t,X,Y){
  b.stars.forEach((s,i)=>{
   const [x,y]=pts[i],on=wake(i);
   if(!s.lit&&on&&b.active&&Math.hypot(x-X,y-Y)<Math.max(22,R*1.45)){
-   s.lit=true;b.n++;count8.textContent=b.n+' / '+m;
+   s.lit=true;fx11('star',b.n);b.n++;count8.textContent=b.n+' / '+m;
    if(b.n===m){
     b.finish=t;clear10(track.name+'已点亮');
     if(!reduced.matches)pts.forEach(([a,d],j)=>{if(j%2===0)emit(a,d,j%3,.72)})
@@ -3233,51 +3614,127 @@ function makeLake(){
  }
  c.globalAlpha=1;aim=null
 }
-function toss(power=.58,dir=1,base=.67){
- if(pebble&&!pebble.ended)return;
+const skips11=['水面初见','七重涟漪','荷心落月','逆流双环','两岸传灯','三星连珠'];
+const lakeTips11=['轻点投石，左右横划试试九跳','划长一点，让石子连跳至少七次','调整横划长度，最后一跳落在花心','向左划，让一颗石子穿过双环','先向右再向左，两次点亮两岸灯','斜向右上划，一次点亮三颗星'];
+let castStep11,lights11;
+function setupSkip11(){
+ castStep11=lights11=0;count8.textContent='0 跳';
+ tip8.textContent=lakeTips11[stage10];$('again8').textContent='投石'
+}
+function path11(power,dir,base,slope){
  const total=2+Math.round(power*7),origin=dir===1?.09:.91,drops=[];
- let nx=0,due=0,span=.46;
- const decay=.79,unit=(.42+.4*power)*(1-decay)/(1-decay**total);
- for(let i=0;i<total;i++){
-  const step=unit*decay**i;
-  drops.push({x:origin+dir*nx,y:base-.10*nx,dx:dir*step,start:due,span,height:(.094+.10*power)*.71**i});
-  nx+=step;due+=span;span*=.875
+ let x=origin,y=base,at=0,span=.41;
+ const unit=(.42+.40*power)/(1-.79**total);
+ for(let i=1;i<=total;i++){
+  const u=(1-.79**i)*unit;
+  const X=origin+dir*u,Y=base+u*slope;
+  drops.push({x,y,X,Y,at,span,high:(.094+.10*power)*.71**(i-1)});
+  x=X;y=Y;at+=span;span*=.875
  }
- pebble={drops,at:performance.now(),total,ended:false};count8.textContent='0 跳';
- tip8.textContent='看石子能跳多远';start()
+ return drops
+}
+function stroke11(x,y,X,Y){
+ return [clamp(Math.abs(X-x)/(.68*w)),X<x?-1:1,clamp(y/h,.57,.76),clamp((Y-y)/h*1.3-.06,-.19,.08)]
+}
+function cast11(x,y,X,Y,ms){
+ if(Math.abs(X-x)<9)quickSkip11();
+ else toss(...stroke11(x,y,X,Y))
+}
+function quickSkip11(){
+ if(won10||pebble&&!pebble.ended)return;
+ const reverse=stage10===3||stage10===4&&lights11;
+ const slope=stage10===5?-.18:-.06;
+ toss([.33,.60,.78,1][castStep11++%4],reverse?-1:1,stage10===5?.73:.67,slope)
+}
+function toss(power=.58,dir=1,base=.67,slope=-.06){
+ if(won10||pebble&&!pebble.ended)return;
+ aim=null;const drops=path11(power,dir,base,slope);
+ pebble={drops,total:drops.length,at:performance.now(),ended:false};tip8.textContent='看石子落在哪里';
+ count8.textContent='0 跳';start()
 }
 function skipping(c,t){
  c.drawImage(lake,0,0,w,h);
- if(!reduced.matches){
-  for(let j=0;j<26;j++){
-   const z=j*.67,k=j*13.94;
-   c.globalAlpha=(.54+.46*Math.sin(z+t*.0031))**3;
-   sparkle(c,w*(.72+.107*Math.sin(k)),h*(.45+(j%19)*.019),j%3?2.8:5.5)
+ const k=reduced.matches?0:t*.001;
+ for(let j=0;j<23;j++){
+  c.globalAlpha=(.54+.46*Math.sin(j*.67+k*3))**3;
+  sparkle(c,w*(.72+.107*Math.sin(j*13.94)),h*(.45+(j%19)*.019),j%3?2.8:5.5)
+ }
+ c.globalAlpha=1;
+ const lv=stage10,p=pebble,now=!p?0:reduced.matches?10:(t-p.at)/1000;
+ const arcs=aim?path11(...stroke11(aim.x,aim.y,aim.X,aim.Y)):p?.drops||[];
+ const dir=arcs[0]?.x>.5?-1:1;
+ const r=clamp(Math.min(w*.058,h*.058),16,34),rx=Math.max(.034*w,r),ry=Math.max(h*.041,r*.57);
+ const targets=[[],[],[[.75,.63]],[[.60,.65],[.25,.63]],[[.82,.626],[.18,.626]],[[.286,.695],[.565,.645],[.856,.592]]][lv];
+ const end=arcs.length-1;
+ const ellipse=(x,y,a,b,color,width)=>{
+  c.beginPath();c.ellipse(x,y,a,b,0,0,tau);c.strokeStyle=color;c.lineWidth=width;c.stroke()
+ };
+ let made=0,ready=0;
+ if(lv>=3&&!aim&&!won10&&(!p||p.ended)){
+  const a=lv===3||lv===4&&lights11?-1:1;
+  c.save();c.translate(w*(a===1?.091:.909),h*(lv===5?.73:.67));c.scale(a,1);
+  glow(c,0,0,23,'#a0eefe86');c.rotate(lv===5?-.24:0);
+  shape(c,'M-8-6L-1 0-8 6M3-6L10 0 3 6',null,'#d3efff',2);c.restore()
+ }
+ targets.forEach(([u,v],i)=>{
+  const x=u*w,y=v*h;
+  const d=arcs.find(({X,Y},j)=>(lv!==2||j===end)&&(lv!==3||dir<0)&&(lv!==4||dir===(i?-1:1))&&(lv!==5||dir>0)&&Math.hypot((X*w-x)/rx,(Y*h-y)/ry)<=1);
+  const active=lv!==4||i===lights11;
+  const lit=lv===4&&i<lights11||active&&d&&!aim&&now>=d.at+d.span;
+  if(lit)made++;
+  if(active&&d)ready++;
+  const color=lit||active&&aim&&d?'#8fffc6':active?'#ffda88':'#93a7c5';
+  glow(c,x,y,r*2,color+'89',.73);
+  ellipse(x,y,rx,ry,color,2);ellipse(x,y,rx*1.13,ry*1.16,color+'80',1);
+  if(lv===4){lantern(c,x,y-r*.8,r*1.08,.08*Math.sin(k*2),active||lit?1:.39)}
+  else if(lv===2){
+   c.save();c.translate(x,y);c.scale(r/22,r/22);
+   shape(c,'M0 1L19-5C36 18-24 18-22 1Q-18-15 13-9Z','#328d84','#99fdd5',1.2);
+   for(const a of [-1,1,-.52,.52,0]){
+    c.save();c.rotate(a);shape(c,'M0 1Q-10-6 0-20Q10-7 0 1','#ffb5c7','#ffefcf',1.2);c.restore()
+   }
+   c.restore()
   }
-  c.globalAlpha=1
- }
- if(aim){
-  line(c,aim.x,aim.y,aim.X,aim.Y,1.6,'#ffebae');sparkle(c,aim.X,aim.Y,12);glow(c,aim.X,aim.Y,28,'#ffbf6cac')
- }
- if(!pebble)return;
- const p=pebble,now=reduced.matches?10:(t-p.at)/1000;
+  if(lv!==4||lit)sparkle(c,x,y,lit?r*.85:r*.54);
+  if(lit)for(let j=0;j<8;j++)sparkle(c,x+Math.sin(j*2.4)*r,y-r*(.5+(j*.7+k*.57)%1.6),4)
+ });
  let hits=0;
- for(const d of p.drops){
-  if(now<d.start)break;
-  const q=clamp((now-d.start)/d.span);
-  const x=(d.x+d.dx*q)*w,y=(d.y-.10*Math.abs(d.dx)*q)*h;
+ if(aim){
+  line(c,aim.x,aim.y,aim.X,aim.Y,1.4,'#ffebaeaf');glow(c,aim.X,aim.Y,28,'#ffbf6cac');sparkle(c,aim.X,aim.Y,11);
+  c.save();c.setLineDash([3,5]);c.strokeStyle='#fff4c5c9';c.lineWidth=1.45;
+  for(const d of arcs){
+   c.beginPath();c.moveTo(d.x*w,d.y*h);
+   c.quadraticCurveTo((d.x+d.X)*w*.5,((d.y+d.Y)*.5-d.high*2)*h,d.X*w,d.Y*h);
+   c.stroke();dot(c,d.X*w,d.Y*h,3,'#fff9c3')
+  }
+  c.restore();sparkle(c,arcs[end].X*w,arcs[end].Y*h,12);
+  if(count8.textContent!==arcs.length+' 跳')count8.textContent=arcs.length+' 跳';
+  const ok=!lv||lv===1&&arcs.length>=7||lv>1&&ready===(lv===4?1:targets.length);
+  const prompt=ok?'轨迹合适，松手投石':lv===4&&lights11?'向左划，瞄准左岸的灯':lakeTips11[lv];
+  if(tip8.textContent!==prompt)tip8.textContent=prompt;
+  return
+ }
+ if(!p){
+  if(count8.textContent!=='0 跳')count8.textContent='0 跳';
+  if(tip8.textContent!==lakeTips11[lv])tip8.textContent=lakeTips11[lv];
+  return
+ }
+ for(const d of arcs){
+  if(now<d.at)break;
+  const q=clamp((now-d.at)/d.span);
+  const x=(d.x+(d.X-d.x)*q)*w,y=(d.y+(d.Y-d.y)*q)*h;
   if(q<1){
-   const a=y-4*d.height*h*q*(1-q);
-   glow(c,x,a,21,'#ffcf64c2');glow(c,x,y,20,'#ffe1998b',.23);
+   const a=y-4*d.high*h*q*(1-q);
+   glow(c,x,a,23,'#ffcf64c2');glow(c,x,y,20,'#ffe1998b',.23);
    c.beginPath();c.ellipse(x,a,8,4,now*12,0,tau);c.fillStyle='#fff1bb';c.fill();
    break
   }
   hits++;
-  const age=reduced.matches?.4:now-d.start-d.span;
-  if(age>=1.4)continue;
-  c.save();c.globalAlpha=clamp(1-age/1.4);
-  c.strokeStyle='#fff0b0';c.lineWidth=1.7;
-  for(let r of [9+age*42,4+age*34]){c.beginPath();c.ellipse(x,y,r,r*.27,0,0,tau);c.stroke()}
+  if(!d.sounded){d.sounded=true;fx11('stone',hits)}
+  const age=reduced.matches?.38:now-d.at-d.span;
+  if(age>=1.3)continue;
+  c.save();c.globalAlpha=clamp(1-age/1.3);
+  for(const size of [9+age*42,4+age*34])ellipse(x,y,size,size*.27,'#fff0b0',1.7);
   if(age<.4)for(let i=0;i<13;i++){
    const z=age*2.5;dot(c,x+z*(i-6)*7,y-(.5+.45*Math.sin(i*77))*147*z*(1-z),1.8,'#fff8ca')
   }
@@ -3286,9 +3743,68 @@ function skipping(c,t){
  if(count8.textContent!==hits+' 跳')count8.textContent=hits+' 跳';
  if(hits===p.total&&!p.ended){
   best=Math.max(best,hits);p.ended=true;
-  tip8.textContent='最好成绩 '+best+' 跳 · 再划一次试试'
+  if(lv===4)lights11=made;
+  if(!lv||(lv===1?hits>=7:made===targets.length))clear10(['掠过月光，连跳 '+hits+' 次','轻舟追不上这颗石子','落在一朵花里','两圈涟漪相遇了','两岸都亮了','三星一线，满湖星光'][lv]);
+  else p.hint=lv===4&&made?'右岸亮了，向左划点亮另一盏':lv===1?'还差 '+(7-hits)+' 跳，再划长一点':lv===2?'让最后一跳落在荷花上':lv===3&&dir>0?'试试从右向左划':lakeTips11[lv]
  }
+ if(!won10&&p.ended&&tip8.textContent!==p.hint)tip8.textContent=p.hint
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 function seaPoint(e){
  const r=stage.getBoundingClientRect();
  return {x:e.clientX-r.left,y:e.clientY-r.top}
@@ -3309,7 +3825,7 @@ sea.onpointerdown=e=>{
  if(!e.isPrimary||e.button!==0)return;
  const {x,y}=seaPoint(e);
  if(activity==='skip'){
-  if(y<h*.446||pebble&&!pebble.ended)return;
+  if(won10||y<h*.446||pebble&&!pebble.ended)return;
   aim={x,y,X:x,Y:y,t:performance.now()}
  }
  if(sea.setPointerCapture)sea.setPointerCapture(e.pointerId);steer(e)
@@ -3317,20 +3833,21 @@ sea.onpointerdown=e=>{
 sea.onpointermove=e=>{if(garden9){if(activity==='flies'&&e.isPrimary&&e.buttons){const p=seaPoint(e);garden9.down(p.x,p.y,true);if(reduced.matches)render(performance.now())}return}if(e.isPrimary&&(e.buttons||e.pointerType==='mouse'&&activity==='voyage'))steer(e)};
 sea.onpointerup=e=>{
  if(!e.isPrimary||!aim||activity!=='skip')return;
- const dx=seaPoint(e).x-aim.x,dist=Math.abs(dx),elapsed=Math.max(85,performance.now()-aim.t),y=aim.y;aim=null;
- const power=clamp(dist/w*.61+dist/(w*elapsed)*170);
- toss(dist<9?.24:power,dx<0?-1:1,clamp(y/h,.6,.8))
+ const a=aim,p=seaPoint(e);aim=null;cast11(a.x,a.y,p.x,p.y,performance.now()-a.t);
+
+
 };
-sea.onpointercancel=()=>{aim=null};
+sea.onpointercancel=()=>{aim=null;if(reduced.matches)render(performance.now())};
 sea.onkeydown=e=>{
  if(garden9){garden9.key(e);if(reduced.matches)render(performance.now());return}
- if(activity==='skip'&&(e.key===' '||e.key==='Enter')){e.preventDefault();if(!e.repeat)toss();return}
+ if(activity==='skip'&&(e.key===' '||e.key==='Enter')){e.preventDefault();if(!e.repeat)quickSkip11();return}
  if(activity!=='voyage'||!e.key.startsWith('Arrow'))return;
  e.preventDefault();pod.active=true;pod.lock=-1;pod.tx=clamp(pod.tx+Math.min(.05,24/w)*((e.key==='ArrowRight')-(e.key==='ArrowLeft')),.05,.95);
  pod.ty=clamp(pod.ty+Math.min(.05,24/h)*((e.key==='ArrowDown')-(e.key==='ArrowUp')),.045,.95);
  if(reduced.matches)render(performance.now())
 };
 $('again8').onclick=()=>{
+ if(activity==='skip'&&!won10){quickSkip11();sea.focus({preventScroll:true});return}
  if(maps10[activity]&&!(activity==='flies'&&!won10)){load10(activity,stage10);return}
  if(garden9){garden9.again();sea.focus({preventScroll:true});start();return}
  if(activity==='voyage'){newVoyage();start()}else toss(.48+Math.random()*.52,(flip8=!flip8)?1:-1);
@@ -3357,7 +3874,7 @@ function letterStart(){
  mail8.classList.remove('reading');
  if(!mail8.hasAttribute('open'))mail8.showModal();else moods8.querySelector('button').focus()
 }
-function unfold8(i){
+function unfold8(i){fx11('paper');
  letter8=letters8[i];moods8.hidden=true;$('paper8').hidden=false;mail8.classList.add('reading');
  $('letterTitle').textContent=letter8[0];$('body8').textContent=letter8[1];$('sign8').textContent=letter8[2];
  $('paper8').focus({preventScroll:true})
@@ -3543,12 +4060,12 @@ function createFlies9(){
  }
  function take(b){
   if(b.bubble){
-   b.bubble=false;wrong=-1;update(lv===5&&b.rank!==n+1?'泡泡破了，先按顺序捉萤火虫':'泡泡破了，再点一下捉住它');return
+   fx11('stone',0);b.bubble=false;wrong=-1;update(lv===5&&b.rank!==n+1?'泡泡破了，先按顺序捉萤火虫':'泡泡破了，再点一下捉住它');return
   }
   if(lv===1&&b.blue||numbered&&b.rank!==n+1||lv===3&&b.blue!==!!(n%2)){
-   wrong=b.i;update();tip8.textContent='再试试，'+tip8.textContent;return
+   fx11('miss');wrong=b.i;update();tip8.textContent='再试试，'+tip8.textContent;return
   }
-  wrong=-1;b.caught=performance.now();n++;update()
+  fx11('star',n);wrong=-1;b.caught=performance.now();n++;update()
  }
  function release(){
   opening=performance.now();$('again8').textContent='重来';clear10(flowers10[lv]+'开了')
@@ -3676,18 +4193,33 @@ function jewels10(){
   const gold='#fff1bd',ice='#acfffa';
   glow(c,0,0,29,['#97f4c95e','#9fa7ff69','#5debff42','#fe94af60','#bc91f555'][i]);
   if(i===0){
-   c.rotate(.21);
-   shape(c,'M-8-15L-10-22H10L8-15Z','#d08f61',gold,1.1);
-   shape(c,'M-10-15H10Q7-10 14-6Q19-3 16 15Q14 22 0 22Q-14 22-16 15Q-19-3-14-6Q-7-10-10-15Z',grad(c,-16,39,[0,'#75c8cb',.32,'#407998',.65,'#289ca1',1,'#96f7d7']),ice,1.7);
-   shape(c,'M-11-12H11M-12 1L-12 7M-8 17Q0 20 9 16',null,'#defff5',1.7);
-   firefly9(c,2,6,4,0);sparkle(c,-4,-2,6);sparkle(c,21,-9,5)
+   c.rotate(-.18);
+   glow(c,0,0,34,'#ff5b385e');
+   shape(c,'M-14-18L-9-23H9L14-18V21H-14Z',grad(c,-21,43,[0,'#ff8e47',.4,'#f73a23',1,'#a60729']),gold,1.5);
+   dot(c,0,-15,2,gold);
+   shape(c,'M-10 4L0-7 10 4 0 15Z','#ffcd77','#ffeca2',1);
+   c.fillStyle='#af1921';c.font='bold 13px KaiTi,serif';c.textAlign='center';c.fillText('吉',0,8);sparkle(c,19,-9,6)
   }else if(i===1){
-   c.rotate(-.25);dot(c,0,0,19,'#9575da');dot(c,0,0,18,gold);dot(c,0,0,16,'#4c5489');
-   shape(c,'M-3-19L7-10L4 18L-7 8Z',grad(c,-18,36,[0,ice,.62,'#949ff7',1,'#ffb0db']),gold,1.3);
-   shape(c,'M-24 13L2 0L24-14',null,'#fff6c0',2);
-   sparkle(c,3,0,11);sparkle(c,23,-13,8);sparkle(c,-21,-8,4)
+   for(let j=0;j<23;j++){
+    const u=j*tau/23,l=18+j%4*2;
+    line(c,4*Math.cos(u),4*Math.sin(u),l*Math.cos(u),l*Math.sin(u),1.45,[gold,'#ff8172','#a4d7ff'][j%3]);dot(c,l*Math.cos(u),l*Math.sin(u),1.65,gold)
+   }
+   sparkle(c,0,0,10)
   }else if(i===2){
-   whale(c,-2,-1,54,-.12,.4);sparkle(c,0,-16,7);sparkle(c,17,12,4)
+   glow(c,0,-4,29,'#ff875974');tower11(c,0,22,.38);sparkle(c,0,-14,10);sparkle(c,18,-18,5)
+
+
+
+
+
+
+
+
+
+
+
+
+
   }else if(i===3){
    for(const j of [-1,1]){
     c.save();c.translate(9*j,-6*j);c.rotate(j*.25);
@@ -3704,8 +4236,116 @@ function jewels10(){
  }
 }
 // Keep just the cleared stages and best move counts in this browser.
+const pairs11=['初见','星光接力','三次共鸣','星序回声','镜中双星','星海终曲'];
+function createPair9(){
+ const lv=stage10,card=$('pairCard9'),memory=lv===3||lv===5;
+ // 0 and 1 are the two stars. 2 is a chord, either hand may lead.
+ const seq=[[2],[0,1,0,0,1,1],[2,2,2],[1,0,0,1,1],[0,1,1,0,1,0],[2,0,1,2,1,0]][lv];
+ const colors=['#95ebff','#ffd582','#ffd2e4'],labels=['晨','晚','双'];
+ const hint=['各点一颗星，试试能否同时点亮','照着星谱，从左到右接力','两颗都点亮算一拍，试试连合三拍','记住星谱，点亮第一颗后会藏起来','反着点，谱上写晨就点晚','记住星谱，双代表两颗都点亮'][lv];
+ let n,held,first,best,stamp,result,finished,reveal,flashed,side;
+ function again(){
+  held=side=-1;flashed=-500;n=0;first=0;best=Infinity;finished=null;reveal=true;
+  card.hidden=true;tip8.textContent=hint;count8.textContent=lv?'0 / '+seq.length:'双星待亮';$('again8').textContent='重来'
+ }
+ again();
+ function frame(){
+  const {top,bottom}=bounds10(),H=bottom-top;
+  const r=Math.min(w*.158,H*.173,102);
+  return {r,cx:w/2,cy:top+H*.525,gap:Math.min(w*.226,r*1.94),H,top}
+ }
+ function paint(t){
+  const c=ctx,k=reduced.matches?0:t*.001,{r,cx,cy,gap,H,top}=frame();
+  if(finished!==null){
+   const p=reduced.matches?1:clamp((t-finished)/950);
+   duo9(c,cx,top+H*.30,Math.min(w*.414,H*.46,300),k,30*(1-p)**3);
+   const phrase=lv===0?(best<.1?'两颗星，在同一瞬间亮了':'两颗星，终于在这里相遇'):result;
+   drawText(c,phrase,cx,top+H*.59,w*.91,clamp(Math.min(w*.05,H*.08),14,24));
+   const pos=Math.round(top+H*.83)+'px';
+   if(card.style.top!==pos)card.style.top=pos;
+   return
+  }
+  if(lv){
+   const step=Math.min(w/(seq.length+1),H*.22,63),y=top+H*.156;
+   for(let i=0;i<seq.length;i++){
+    const x=cx+step*(i-(seq.length-1)/2),val=seq[i],color=colors[val],known=reveal||i<n;
+    if(i)line(c,x-step*.67,y,x-step*.33,y,1.4,'#fff5cb77');
+    if(i===n)glow(c,x,y,step*.65,'#ffd3778c');
+    dot(c,x,y,step*.371,i===n?'#ffecb3':'#14233f');
+    dot(c,x,y,step*.329,i<n?color:'#182345');
+    drawText(c,known?labels[val]:'?',x,y+1,step*.6,step*.36,i<n?'#091939':known?color:'#cde4f4');
+    if(i===n)sparkle(c,x,y+step*.42,step*.14)
+   }
+  }else drawText(c,'晨星  ·  晚星',cx,top+H*.16,w*.83,clamp(H*.068,15,23),'#ffefcc');
+  for(let j=0;j<2;j++){
+   const on=j===held,lit=on||(!reduced.matches&&side===j&&t-flashed<180),x=cx+(j?gap:-gap),col=colors[j];
+   c.save();c.translate(x,cy);c.scale(r/80,r/80);
+   glow(c,0,0,134,col+(lit?'db':'69'));dot(c,0,0,75,lit?col+'93':'#081831cc');
+   for(const [rr,a] of [[77,'e5'],[61,'66'],[94+6*Math.cos(k*2),'4d']]){
+    c.beginPath();c.arc(0,0,rr,0,tau);c.lineWidth=1.5;c.strokeStyle=col+a;c.stroke()
+   }
+   for(let i=0;i<16;i++){
+    const a=i*tau/16+k*.35;
+    if(i%4===0)sparkle(c,77*Math.cos(a),77*Math.sin(a),8);
+    else dot(c,77*Math.cos(a),77*Math.sin(a),1.7,col)
+   }
+   glow(c,0,0,52,col);sparkle(c,0,0,lit?65:42+Math.cos(k*3)*4);c.rotate(.785);sparkle(c,0,0,21);
+   c.restore();
+   drawText(c,on?'已点亮':labels[j]+' 星',x,cy+1.54*r,w/3,clamp(r*.32,14,21),col)
+  }
+  const msg=memory?'点星谱或按回车可重看':navigator.maxTouchPoints?'一个人也可以用两根手指':'左手 A 键，右手 L 键';
+  drawText(c,msg,cx,top+H*.919,w*.88,clamp(H*.055,12,17),'#edf2ff')
+ }
+ function tap(i,when){
+  if(finished!==null||held===i)return;
+  const target=seq[n];
+  flashed=performance.now();side=i;
+  if(memory)reveal=false;
+  fx11(target!==2&&i!==(lv===4?1-target:target)?'miss':i?'right':'left');
+  if(target===2){
+   if(held<0){
+    held=i;first=when;count8.textContent=i?'还差晨星':'还差晚星';tip8.textContent=i?'点亮左边的晨星':'点亮右边的晚星';return
+   }
+   best=Math.min(best,Math.abs(when-first)/1000);held=-1
+  }else if(i!==(lv===4?1-target:target)){
+   reveal=true;tip8.textContent='再试试，这一拍点'+labels[lv===4?1-target:target]+'星';return
+  }
+  n++;
+  if(n<seq.length){
+   count8.textContent=n+' / '+seq.length;
+   tip8.textContent=memory?'星谱已藏起，跟着记忆继续':lv===2?'合拍成功，再点亮一对星星':hint;
+   return
+  }
+  finished=performance.now();
+  const d=new Date();stamp=d.getFullYear()+' · '+String(d.getMonth()+1).padStart(2,'0')+' · '+String(d.getDate()).padStart(2,'0');
+  const delta=best>=100?'差'+Math.round(best)+'秒':'差'+best.toFixed(2)+'秒';
+  count8.textContent=lv===0||lv===2?delta:n+' / '+n;
+  result=lv===0?'相'+delta:lv===2?'最佳相'+delta:pairs11[lv]+' · '+n+' 拍';
+  clear10(lv===2?'三次合拍，已记最佳':lv?'星谱已点亮':'两颗星都亮了');card.hidden=false
+ }
+ function down(x,y,drag,when){
+  if(drag||finished!==null)return;
+  const {r,cx,cy,gap,top,H}=frame();
+  if(memory&&Math.abs(y-top-H*.156)<H*.12){reveal=true;tip8.textContent=hint;return}
+  if(Math.hypot(Math.abs(x-cx)-gap,y-cy)<=r*1.38)tap(x<cx?0:1,when)
+ }
+ function key(e){
+  const k=e.key.toLowerCase();
+  if(finished!==null||e.repeat||!['a','l','arrowleft','arrowright',' ','enter'].includes(k))return;
+  e.preventDefault();
+  if(memory&&k==='enter'){reveal=true;tip8.textContent=hint;return}
+  tap(k===' '||k==='enter'?Number(held===0):Number(k==='l'||k==='arrowright'),e.timeStamp)
+ }
+ function poster(c){
+  duo9(c,540,739,355,0);
+  drawText(c,result,540,958,804,61);
+  drawText(c,stamp,540,1057,870,38,'#ffe8c1','Georgia,serif')
+ }
+ return {paint,down,key,again,poster,blur(){if(finished===null&&held>=0){held=-1;tip8.textContent=hint;count8.textContent=lv?n+' / '+seq.length:'双星待亮'}}}
+}
+
 const flowers10=['晚风铃','金盏花','七瓣雪','鸢尾星','琉璃莲','双生花'];
-const maps10={mirrors:mirrors10.map(g=>g.name),flies:flowers10,voyage:courses10.map(g=>g.name)};
+const maps10={mirrors:mirrors10.map(g=>g.name),flies:flowers10,game:rains11,skip:skips11,pair:pairs11,voyage:courses10.map(g=>g.name)};
 let stage10=0,won10=false,ledger10={},canSave10=true;
 const atlas=$('atlas10'),saveKey10='starlit-stages-1';
 try{
@@ -3733,9 +4373,10 @@ function prepare10(index){
 }
 function clear10(text,moves=1){
  if(won10)return;
- won10=true;
+ won10=true;fx11('win');
  const k=activity+stage10;
- ledger10[k]=Math.min(moves,ledger10[k]||Infinity);
+ ledger10[k]=(activity==='game'?Math.max:Math.min)(moves,ledger10[k]||(activity==='game'?0:Infinity));
+ badge11();
  try{localStorage.setItem(saveKey10,JSON.stringify(ledger10));canSave10=true}catch{canSave10=false}
  tip8.textContent=text;$('hint10').hidden=true;
  $('again8').textContent='重玩';
@@ -3753,18 +4394,26 @@ function choose10(mode){
  for(const b of $('grids10').children)b.setAttribute('aria-pressed',String(b.dataset.book===mode));
  $('meter10').firstChild.textContent='已点亮 '+count+' / '+list.length;
  $('meter10').lastChild.style.setProperty('--lit',count/list.length*100+'%');
- $('record10').textContent=canSave10?(Object.keys(ledger10).length===23?'23 关全部点亮。整片星河都记得你来过。':'可任选一关，进度只保存在当前浏览器。'):'当前浏览器无法保存进度，本次仍可游玩。';
+ $('record10').textContent=canSave10?(Object.keys(ledger10).length===41?'41 关全部点亮。整片星河都记得你来过。':'可任选一关，进度只保存在当前浏览器。'):'当前浏览器无法保存进度，本次仍可游玩。';
  list.forEach((name,i)=>{
   const b=document.createElement('button'),best=ledger10[mode+i];
   b.classList.toggle('done10',!!best);
   const current=activity===mode&&stage10===i;
   if(current)b.setAttribute('aria-current','step');
-  b.append(el5('small','',String(i+1).padStart(2,'0')),el5('span','',name),el5('em','',best?mode==='mirrors'?'最佳 '+best+' 步':'已点亮':current?'当前':'未点亮'));
+  b.append(el5('small','',String(i+1).padStart(2,'0')),el5('span','',name),el5('em','',best?mode==='mirrors'?'最佳 '+best+' 步':mode==='game'?'最佳 '+best+' 颗':'已点亮':current?'当前':'未点亮'));
   b.onclick=()=>{if(current&&!won10){atlas.close();sea.focus({preventScroll:true});return}load10(mode,i)};
   area.append(b)
  })
 }
-function open10(){choose10(activity);atlas.showModal()}
+function open10(){if(activity==='game')pause7();choose10(activity);atlas.showModal()}
+function badge11(){
+ const total=Object.values(maps10).reduce((n,list)=>n+list.length,0);
+ $('progress11').textContent=Object.keys(ledger10).length+' / '+total
+}
+badge11();
+$('homeAtlas11').onclick=()=>{choose10('skip');atlas.showModal()};
+$('sceneMoon11').onclick=()=>skyMode(true);
+
 $('select10').onclick=open10;
 for(const b of $('grids10').children)b.onclick=()=>choose10(b.dataset.book);
 $('next10').onclick=()=>{if(stage10+1===maps10[activity].length)open10();else load10(activity,stage10+1)};
@@ -3887,7 +4536,7 @@ function createMirrors9(){
  function rotate(i){
   if(won)return;
   if(fixed.includes(i)){tip8.textContent='方镜是固定的，试试转动圆镜';return}
-  suggest=-1;turn=i;at=performance.now();moves++;mirrors[i][2]^=1;trace()
+  fx11('mirror');suggest=-1;turn=i;at=performance.now();moves++;mirrors[i][2]^=1;trace()
  }
  function down(x,y){
   const {a,b,X,Y}=layout();
@@ -3932,82 +4581,82 @@ function duo9(c,cx,cy,r,t,split=0){
  }
  glow(c,0,-3,23,'#ffbd8288');shape(c,'M0 10C-26-9-7-18 0-9C7-18 26-9 0 10','#fff2c0','#ffcca3',.7);c.restore()
 }
-function createPair9(){
- let taps,delta,finished,stamp;
- const card=$('pairCard9');
- function again(){
-  taps=[null,null];finished=null;card.hidden=true;count8.textContent='同屏一起玩';
-  tip8.textContent='各点一颗星，试试能不能同时点亮';$('again8').textContent='重来'
- }
- again();
- function frame(){
-  const radius=Math.min(w*.158,h*.145,102),cx=w/2,cy=h*(h>530?.49:.50);
-  return {radius,cx,cy,gap:Math.min(w*.226,radius*1.98)}
- }
- function paint(t){
-  const c=ctx,k=reduced.matches?0:t*.001,{radius:r,cx,cy,gap}=frame(),small=h<531;
-  if(finished!==null){
-   const p=reduced.matches?1:1-(1-clamp((t-finished)/950))**3,rad=Math.min(w*.42,h*.31,315);
-   const y=h*(small?.419:.413);
-   duo9(c,cx,y,rad,k,36*(1-p));
-   drawText(c,delta<.1?'两颗星，在同一瞬间亮了':delta<.6?'只差一点点，就能同时亮起':'两颗星，终于在这里相遇',cx,h*(small?.638:.617),w*.9,clamp(Math.min(w*.05,h*.044),14,26));
-   return
-  }
-  const color=['#95ebff','#ffd582'];
-  for(let j=0;j<2;j++){
-   const on=taps[j]!==null,s=j?1:-1,x=cx+gap*s,col=color[j];
-   c.save();c.translate(x,cy);c.scale(r/80,r/80);
-   glow(c,0,0,134,col+(on?'db':'69'));dot(c,0,0,75,on?col+'93':'#081831cc');
-   for(const [rr,a] of [[77,'e5'],[61,'66'],[94+6*Math.cos(k*2),'4d']]){
-    c.beginPath();c.arc(0,0,rr,0,tau);c.lineWidth=1.5;c.strokeStyle=col+a;c.stroke()
-   }
-   for(let i=0;i<16;i++){
-    const a=i*tau/16+k*.35;
-    if(i%4===0)sparkle(c,77*Math.cos(a),77*Math.sin(a),8);
-    else dot(c,77*Math.cos(a),77*Math.sin(a),1.7,col)
-   }
-   glow(c,0,0,52,col);sparkle(c,0,0,on?65:42+Math.cos(k*3)*4);c.rotate(.785);sparkle(c,0,0,21);
-   c.restore();
-   drawText(c,on?'已点亮':j?'晚 星':'晨 星',x,cy+1.56*r,w/3,clamp(r*.3,15,21),col)
-  }
-  if(!small)drawText(c,navigator.maxTouchPoints?'一个人也可以用两根手指':'也可以同时按下 A 和 L 键',cx,h*.735,w*.88,clamp(w*.036,13,17),'#edf2ff')
- }
- function tap(i,when){
-  if(finished!==null||taps[i]!==null)return;
-  taps[i]=when;
-  if(taps[1-i]===null){
-   count8.textContent='等另一颗星亮起';tip8.textContent=i?'点亮左边的晨星':'点亮右边的晚星';return
-  }
-  finished=performance.now();delta=Math.abs(taps[0]-taps[1])/1000;
-  const d=new Date();stamp=d.getFullYear()+' · '+String(d.getMonth()+1).padStart(2,'0')+' · '+String(d.getDate()).padStart(2,'0');
-  count8.textContent='相差 '+delta.toFixed(2)+' 秒';tip8.textContent=delta<.005?'同步点亮！留一张纪念海报吧':'点「再合拍」试试更小的时间差';
-  $('again8').textContent='再合拍';card.hidden=false
- }
- function down(x,y,drag,when){
-  if(drag)return;
-  const {radius:r,cx,cy,gap}=frame();
-  if(Math.hypot(Math.abs(x-cx)-gap,y-cy)<=r*1.38)tap(x<cx?0:1,when)
- }
- function key(e){
-  const k=e.key.toLowerCase();
-  if(e.repeat||!['a','l','arrowleft','arrowright',' ','enter'].includes(k))return;
-  e.preventDefault();tap(k===' '||k==='enter'?Number(taps[0]!==null):Number(k==='l'||k==='arrowright'),e.timeStamp)
- }
- function poster(c){
-  duo9(c,540,739,355,0);
-  drawText(c,count8.textContent,540,958,804,61);
-  drawText(c,stamp,540,1057,870,38,'#ffe8c1','Georgia,serif')
- }
- return {paint,down,key,again,poster,blur(){if(finished===null)again()}}
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 addEventListener('resize',()=>{clearTimeout(resizer);resizer=setTimeout(resize,130)});
 const menu9=$('menu9');
 $('more9').onclick=()=>menu9.showModal();
 $('picks9').addEventListener('click',e=>{if(e.target.closest('button'))menu9.close()},true);
 function sceneName9(){
  $('look9').textContent=nights[night].name;
- const p=nights[night].colors;
- $('swatch9').style.background='linear-gradient(150deg,'+['#60efd6','#ffc1e6','#99c9ff','#e6b5ff'][night]+','+p[2]+' 60%,'+p[5]+')';
+ $('beacon11').hidden=night!==4;const p=nights[night].colors;
+ $('swatch9').style.background='linear-gradient(150deg,'+['#60efd6','#ffc1e6','#99c9ff','#e6b5ff','#ffbe5f'][night]+','+p[2]+' 60%,'+p[5]+')';
 }
 sceneName9();
 let garden9=null;
