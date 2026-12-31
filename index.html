@@ -416,10 +416,101 @@ body.flying footer{pointer-events:none;visibility:hidden}
 @media(max-width:550px) and (min-aspect-ratio:11/10){#center .ico{display:none}#center .pill{width:93px;letter-spacing:0;font-size:13px}}
 @media(max-width:355px){#center .pill{font-size:14px;width:40vw;letter-spacing:.025em}}
 @media(prefers-reduced-motion:reduce){.spark5{display:none}}
+/* Night tools */
+#local{position:absolute;top:calc(100% + clamp(15px,2.65vh,30px));left:50%;transform:translateX(-50%);pointer-events:none;font-size:clamp(12px,1vw,16px);text-shadow:0 1px 7px #09142a}
+#title:after{content:'';position:absolute;right:-.03em;top:.02em;width:.23em;height:.3em;background:#fff6bd;clip-path:polygon(50% 0,59% 40%,100% 50%,59% 60%,50% 100%,41% 60%,0 50%,41% 40%);animation:shine7 4s ease-in-out infinite}
+@keyframes shine7{50%{opacity:.46;transform:scale(.62)}}
+#stage footer{justify-content:center;bottom:calc(clamp(10px,1.85vh,27px) + env(safe-area-inset-bottom))}
+#stage .sky-tools{width:min(740px,100%);display:grid;grid-template-columns:repeat(5,1fr);padding:5px 10px;border-radius:36px;border:1px solid #ffddab35;background:linear-gradient(180deg,#172c4bc7,#0a142de8);box-shadow:0 7px 24px #040b1957,inset 0 1px #ffffff0f;backdrop-filter:blur(17px);-webkit-backdrop-filter:blur(17px)}
+#stage.showing .sky-tools{display:none}
+#stage .sky-tools button{margin:0;min-width:0;height:46px;min-height:0;gap:8px;font-size:15px;border-radius:28px;letter-spacing:.05em}
+#stage .sky-tools button:before{display:none}
+#stage .sky-tools .ico{color:#ffdf9b;stroke-width:1.5;width:23px;height:23px}
+#stage .sky-tools button:focus-visible{outline-offset:-2px}
+#stage .sky-tools button:hover{background:#fff2c810}
+#stage .sky-tools button:active{background:#ffce7726}
+#stage #game7 .ico{color:#ffe6a4;filter:drop-shadow(0 0 5px #ffba5388)}
+#scenes{padding:24px 24px 20px}
+#scenePicks{display:grid;gap:12px}
+#scenePicks button{position:relative;border-radius:15px;overflow:hidden;border:1.5px solid #fff2;color:#fff3db;height:clamp(58px,10.5vh,97px);justify-content:flex-start}
+#scenePicks button[aria-pressed=true]{border-color:#ffe4ab;box-shadow:0 0 15px #ffdfa21f}
+#scenePicks button[aria-pressed=true]:after{content:"✓";position:absolute;right:14px;top:12px;border-radius:50%;width:22px;height:22px;font:700 14px/22px var(--sans);background:#ffdc95;color:#493112}
+#scenePicks canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#scenePicks span{position:relative;margin-left:20px;letter-spacing:.14em;font:600 20px var(--serif);text-shadow:0 2px 7px #091323,0 0 22px #000b}
+#scenes p{font-size:13px;margin:16px 0 7px}
+#shower{color:var(--gold);min-height:42px}
+#stage.playing :is(header,footer,main,#moon){display:none}
+#stage.playing #festive{opacity:.13}
+#play{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;text-align:center;background:linear-gradient(#01071ac9,#030c2550 50%,#020a21ae);padding:calc(20px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right),env(safe-area-inset-left)) calc(24px + env(safe-area-inset-bottom));animation:appear7 .35s ease-out}
+@keyframes appear7{from{opacity:0}}
+.actHead{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;width:min(970px,100%)}
+#actTitle{margin:0;font:600 clamp(22px,4.2vw,30px)/1.36 var(--serif);color:#fff1ce;letter-spacing:.2em}
+.actHead button{height:42px;padding:0 16px;justify-self:end;font-size:14px;gap:3px}
+#leavePlay{justify-self:start;padding-left:10px}
+#studio,#catcher{display:flex;flex-direction:column;width:min(900px,100%);min-height:0;flex:1}
+.actHint{font-size:clamp(13px,3vw,16px);color:#edf1ff;line-height:1.6;letter-spacing:.04em;margin:clamp(10px,3vh,36px) 0 16px;min-height:1.6em}
+#frame7{position:relative;min-height:0;flex:1;border-radius:23px;border:1px solid #ffe6b743;box-shadow:inset 0 0 45px #02092731;background:radial-gradient(ellipse at top,#4664932b,transparent 58%),#03122b45}
+#artCanvas{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;touch-action:none;cursor:crosshair;outline-offset:3px}
+#artCount{position:absolute;bottom:12px;right:15px;font-size:13px;font-variant-numeric:tabular-nums;color:#fff4d5;text-shadow:0 1px 5px #0a1430;pointer-events:none}
+.actBottom{display:flex;justify-content:center;gap:12px;margin-top:clamp(14px,3.1vh,34px)}
+.actBottom button{padding:0 clamp(14px,3vw,32px);height:49px;gap:6px;border-radius:30px;font-size:16px;letter-spacing:.04em;white-space:nowrap}
+.actBottom button.glass,.actHead .glass{background:#081530bd;border-color:#ffe8c95c}
+.actBottom .ico{width:19px;height:19px}
+#catcher{justify-content:center}
+#gameWelcome{display:flex;align-items:center;flex-direction:column;gap:16px;text-shadow:0 1px 15px #000c;padding-bottom:8vh}
+#gameWelcome .starMark{height:clamp(78px,15vh,150px);width:auto;filter:drop-shadow(0 0 24px #ffae45ad);animation:gleam7 3s ease-in-out infinite}
+@keyframes gleam7{50%{transform:translateY(-8px) rotate(-6deg)}}
+#gameWelcome h3{font:500 clamp(32px,6.5vw,58px)/1.3 var(--serif);margin:0;color:#ffedbb;letter-spacing:.1em}
+#gameHint{font-size:clamp(14px,3.7vw,18px);line-height:1.75;color:#fff5e3}
+#run7{min-width:130px}
+#gameStats{position:relative;display:flex;align-items:center;justify-content:space-between;margin:12px 0 4px;padding-bottom:11px;font-size:15px;letter-spacing:.06em;border-bottom:2px solid #becff230}
+#gameStats b{color:var(--gold);font-size:22px;font-variant-numeric:tabular-nums}
+#timeLine{position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:linear-gradient(90deg,#69d8ca,#ffeaac);transform-origin:left}
+#skyField{flex:1;position:relative;overflow:hidden;touch-action:manipulation}
+#skyField .drop7{position:absolute;left:0;top:0;width:clamp(52px,9.8vmin,74px);aspect-ratio:1;transition:none;border-radius:50%;transform:translate(-50%,-50%);-webkit-tap-highlight-color:transparent}
+.drop7:before{content:"";position:absolute;width:2px;height:125%;background:linear-gradient(transparent,#ffdc9b);bottom:50%;box-shadow:-6px 18px 10px #ffda77b3;opacity:.6}
+.drop7 svg{width:77%;height:77%;filter:drop-shadow(0 0 10px #ffa854c9);pointer-events:none}
+.plus7{position:absolute;pointer-events:none;color:#ffeaac;font-size:24px;text-shadow:0 0 10px #ffa359;animation:point7 .62s ease-out forwards}
+@keyframes point7{from{transform:translate(-50%,-50%) scale(.6)}30%{transform:translate(-50%,-90%) scale(1.23)}to{transform:translate(-50%,-180%);opacity:0}}
+@media(max-width:760px){
+ #stage footer{left:2.7%;right:2.7%;bottom:calc(9px + env(safe-area-inset-bottom))}
+ #stage .sky-tools{width:min(460px,100%);border-radius:22px;padding:4px 2px}
+ #stage .sky-tools button{flex-direction:column;font-size:clamp(12px,3.2vw,14px);height:54px;gap:5px;letter-spacing:.01em;border-radius:16px}
+ #stage .sky-tools .ico{width:22px;height:22px}
+ #local{font-size:12px;gap:8px}
+ .actBottom{gap:8px}.actBottom button{font-size:14px;height:46px;gap:5px}
+}
+@media(max-width:360px){
+ #stage .sky-tools button{height:48px;font-size:11px;gap:3px}
+ #stage .sky-tools .ico{width:20px;height:20px}
+ #local{gap:6px;font-size:11px}
+ #play{padding-left:11px;padding-right:11px}.actBottom button{padding:0 11px}
+}
+@media(max-height:530px){
+ #play{padding-top:9px;padding-bottom:9px}.actHead button{height:36px}
+ #gameWelcome{gap:6px;padding:0}#gameWelcome .starMark{height:60px}
+ #gameWelcome h3{font-size:29px}#gameHint{font-size:14px}
+ .actBottom{margin-top:10px}.actBottom button{height:40px}
+ .actHint{margin:5px 0;font-size:13px}
+ #gameStats{margin-top:5px;padding-bottom:4px}
+ #stage footer{bottom:max(4px,env(safe-area-inset-bottom))}
+ #stage .sky-tools{width:min(690px,100%);padding:2px}
+ #stage .sky-tools button{height:37px;gap:5px;font-size:13px;flex-direction:row}
+ #stage .sky-tools .ico{width:18px;height:18px}
+}
+@media(max-width:540px) and (max-height:530px){#stage .sky-tools button{font-size:11px;flex-direction:column;height:42px;gap:2px}}
+@media(prefers-reduced-motion:reduce){.drop7:before{display:none}}
+
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="gem7" viewBox="0 0 80 80">
+ <defs><linearGradient id="gemFill" x1="0" x2=".6" y2="1"><stop stop-color="#ffffe9"/><stop offset=".48" stop-color="#ffe89c"/><stop offset="1" stop-color="#ffac52"/></linearGradient></defs>
+ <path d="M40 6Q44 4 52 26Q80 28 72 35L58 49Q64 76 56 71L40 62 23 71Q16 73 22 49L8 35Q1 28 28 26Q36 4 40 6Z" fill="url(#gemFill)" stroke="#fff9d0" stroke-width="2"/>
+ <path d="M40 10 41 41 29 28L12 32 39 41 23 65 40 60 41 41 67 32 51 28Z" fill="#fffce2" opacity=".7"/>
+ <path d="M41 41 58 67 55 48 69 32Z" fill="#e37a39" opacity=".32"/>
+</symbol>
 <symbol id="lamp" viewBox="0 0 24 24"><path d="M6 15.3 3.8 5q.1-2.8 8.2-3 8.1.2 8.2 3L18 15.3q-.8 2.2-6 2.3-5.2-.1-6-2.3Z"/><path d="M4.1 5q7.9 3.5 15.8 0M6.2 15q5.8-2.5 11.6 0M12 17.6V22M9 18v2m6-2v2"/></symbol>
 <symbol id="again" viewBox="0 0 24 24"><path d="M3 4.5v5.2h5.2M3.4 9.4a9 9 0 1 1 .8 7.2M12 7.5v5l3.1 1.9"/></symbol>
 <symbol id="out" viewBox="0 0 24 24"><path d="M12 15V2.5m-4.6 4.6L12 2.5l4.6 4.6M7 10H4.6Q3 10 3 11.6v8Q3 21 4.6 21h14.8q1.6 0 1.6-1.6v-7.8q0-1.6-1.6-1.6H17"/></symbol>
@@ -453,13 +544,16 @@ body.flying footer{pointer-events:none;visibility:hidden}
 <button id="wish" class="pill gold" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#lamp"/></svg>放飞心愿</button>
 <button id="meet" class="pill glass" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#stars5"/></svg>遇见一盏灯</button>
 </div>
+<p id="local"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V6a1.7 1.7 0 0 1 3.4 0v5-2a1.7 1.7 0 0 1 3.4 0v2-1a1.7 1.7 0 0 1 3.4 0v2a1.65 1.65 0 0 1 3.3.1v3.1c0 4-2.8 6.8-6.7 6.8h-1.4c-2.5 0-4.3-1.5-5.6-3.1L4 14c-1.6-2.1.8-3.6 2.2-2.2L8 13.6M4 7l-2 .4M4.8 3.5 3.3 2M14.4 3.6l1.8-1.3"/></svg>轻点放烟花<i></i>划出星轨<i></i>长按画心</p>
 </main>
 <footer>
-<p id="local"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V6a1.7 1.7 0 0 1 3.4 0v5-2a1.7 1.7 0 0 1 3.4 0v2-1a1.7 1.7 0 0 1 3.4 0v2a1.65 1.65 0 0 1 3.3.1v3.1c0 4-2.8 6.8-6.7 6.8h-1.4c-2.5 0-4.3-1.5-5.6-3.1L4 14c-1.6-2.1.8-3.6 2.2-2.2L8 13.6M4 7l-2 .4M4.8 3.5 3.3 2M14.4 3.6l1.8-1.3"/></svg>轻点放烟花<i></i>划出星轨<i></i>长按画心</p>
+
 <div class="sky-tools">
 <button id="compose" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#feather"/></svg>烟花寄语</button>
-<button id="draw" aria-haspopup="dialog"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 7-6 7 6v13H5ZM12 2V.7M12 6v1"/><path d="M12 9q.6 4 4 5-3.4.8-4 5-.7-4.2-4-5 3.3-1 4-5" fill="currentColor" stroke="none"/></svg>抽星愿签</button>
-<button id="shower"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10q1 6 6 6-5 1-6 6-1-5-5-6 4-1 5-6ZM9.5 11 19 2m-6 11 9-8m-6 10 4-3"/></svg>看流星雨</button>
+<button id="map7"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 16 3-9 9 4 3-7m-2 9-4 6-8-1"/><g fill="#1a2942"><circle cx="8" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="14" cy="19" r="1.6"/><circle cx="18" cy="11" r="2"/></g><path fill="currentColor" stroke="none" d="m20 0 1.2 3L24 4l-2.8 1L20 8l-1.2-3L16 4l2.8-1Z"/></svg>画星座</button>
+<button id="game7"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1.4 14.2 6l5 .7-3.6 3.6.9 5L12 13l-4.5 2.3.9-5-3.6-3.6 5-.7Z" fill="currentColor" fill-opacity=".2"/><path d="M2 15c2 8 17 8 20 0M3 7v4m18-2v3"/></svg>接星星</button>
+<button id="draw" aria-haspopup="dialog"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 7-6 7 6v13H5ZM12 2V.7M12 6v1"/><path d="M12 9q.6 4 4 5-3.4.8-4 5-.7-4.2-4-5 3.3-1 4-5" fill="currentColor" stroke="none"/></svg>星愿签</button>
+<button id="landscape" aria-haspopup="dialog"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="5"/><path d="M3 17 9 10.5l4.5 4.7L16 13l5 4.7M17 6v4m-2-2h4"/></svg>换夜景</button>
 </div>
 <div id="controls" class="theaterControls" hidden>
 <button id="againShow"><svg class="ico" aria-hidden="true"><use href="#again"/></svg>再放一次</button>
@@ -469,8 +563,45 @@ body.flying footer{pointer-events:none;visibility:hidden}
 </footer>
 <button id="leaveSky" class="glass" hidden><svg class="ico" aria-hidden="true"><use href="#close"/></svg>返回</button>
 <canvas id="launch" aria-hidden="true"></canvas>
+<section id="play" aria-labelledby="actTitle" hidden>
+ <div class="actHead">
+  <button class="glass" id="leavePlay"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg>返回</button>
+  <h2 id="actTitle">画星座</h2>
+  <button class="glass" id="clearArt">重画</button>
+  <button class="glass" id="pauseGame" hidden>暂停</button>
+ </div>
+ <div id="studio">
+  <p class="actHint" id="artHint">轻点连星，或用手指画出一条星轨</p>
+  <div id="frame7">
+   <canvas id="artCanvas" tabindex="0" aria-label="星空画布，用方向键移动，回车落星" aria-describedby="artHint"></canvas>
+   <span id="artCount" aria-live="polite"></span>
+  </div>
+  <div class="actBottom">
+   <button class="glass" id="exampleArt"><svg class="ico" aria-hidden="true"><use href="#stars5"/></svg><span>试个图案</span></button>
+   <button class="glass" id="undoArt">撤销</button>
+   <button class="gold" id="artCard" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#out"/></svg>存海报</button>
+  </div>
+ </div>
+ <div id="catcher" hidden>
+  <div id="gameStats" hidden><span>已接住 <b id="caught">0</b> 颗</span><span>还剩 <b id="seconds">15</b> 秒</span><i id="timeLine"></i></div>
+  <div id="skyField" hidden></div>
+  <div id="gameWelcome">
+   <svg class="starMark" aria-hidden="true" viewBox="0 0 80 80"><use href="#gem7"/></svg>
+   <h3 id="result7" aria-live="polite">接住这场星雨</h3>
+   <p id="gameHint">15 秒内，点一下发光的星星就能接住它。</p>
+   <div class="actBottom"><button class="gold" id="run7">开始接星</button><button class="glass" id="scoreCard" aria-haspopup="dialog" hidden>存海报</button></div>
+  </div>
+ </div>
+</section>
 <p class="sr" id="status" aria-live="polite"></p><p id="notice" role="status"></p>
 </div>
+<dialog id="scenes" aria-labelledby="sceneTitle">
+ <button class="close" aria-label="关闭"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button>
+ <h2 id="sceneTitle">换一片夜空</h2>
+ <div id="scenePicks"></div>
+ <p>选中的夜景也会出现在你的海报上。</p>
+ <button id="shower"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10q1 6 6 6-5 1-6 6-1-5-5-6 4-1 5-6ZM9.5 11 19 2m-6 11 9-8m-6 10 4-3"/></svg>看流星雨</button>
+</dialog>
 <dialog id="skybox" aria-labelledby="skyTitle">
 <button class="close" aria-label="关闭"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button>
 <svg class="ico editorSign" aria-hidden="true"><use href="#shell"/></svg>
@@ -1107,11 +1238,55 @@ function sparkle(c,x,y,r,alpha=1){
  c.save();c.translate(x,y);c.scale(r,r);c.globalAlpha*=alpha;
  shape(c,'M0-1Q.04-.07 .77 0Q.07 .04 0 1Q-.06 .05-.77 0Q-.05-.05 0-1','#fff5ce');c.restore()
 }
-// The river, sky and skyline are painted once per viewport.
-function scenery(c,w,h,card=false){
+const nights=[
+ {name:'极光海',colors:['#020c26','#092142','#14516d','#447ca0','#c3818d','#ffd499'],water:['#2c5266','#143b59','#061126']},
+ {name:'落霞粉',colors:['#150e31','#382454','#73396b','#aa5473','#fc876d','#ffda8a'],water:['#764061','#41274c','#130d26']},
+ {name:'月光蓝',colors:['#030920','#0e2047','#233e76','#586198','#c08394','#ffc18b'],water:['#363d66','#1d3259','#060e27']}
+];
+let night=0;
+try{night=[0,1,2].includes(Number(localStorage.getItem('night7')))?Number(localStorage.getItem('night7')):0}catch{}
+function aurora(c,w,h,field){
+ c.save();c.globalCompositeOperation='screen';
+ const n=Math.min(1200,Math.ceil(w)),dx=w/n;
+ for(let i=-Math.ceil(n*.16);i<n*1.32;i++){
+  const u=i/n,x=u*w;
+  const fold=.40+.135*Math.sin(6.8*u-1.07)+.055*Math.cos(13*u)+.04*Math.sin(17*u+.8)+.008*field(u*22,4);
+  const y=h*fold,span=h*(.21+.21*field(u*6,89)),dx2=span*(.14+.25*u);
+  const silk=.56+.21*field(68*u,10)+.23*field(u*197,4);
+  const shade=(.4+.6*Math.pow(Math.abs(u-(w/h<1.3?.5:.3)),.35))*silk;
+  const g=c.createLinearGradient(0,y-span,0,y+.13*h);
+  const k=span/(span+.13*h);
+  g.addColorStop(0,'#7866ff00');g.addColorStop(.46*k,'#7f79ff37');g.addColorStop(.82*k,'#22d9be70');
+  g.addColorStop(.974*k,'#68ffe789');g.addColorStop(k,'#77ffd79a');g.addColorStop(k+.23*(1-k),'#2ae9bf40');g.addColorStop(1,'#23b5dd00');
+  c.globalAlpha=clamp((u+.16)*6)*clamp((1.32-u)*4)*shade*(.35+.56*Math.pow(Math.cos(4*u+.2),2));
+  line(c,x-dx2,y-span,x+dx2*.13*h/span,y+.13*h,dx*1.1,g);
+ }
+ c.restore()
+}
+function pickScene(){
+ const list=$('scenePicks');
+ if(!list.children.length)nights.forEach((item,i)=>{
+  const b=document.createElement('button'),thumb=document.createElement('canvas');
+  thumb.width=632;thumb.height=175;thumb.setAttribute('aria-hidden','true');
+  const g=thumb.getContext('2d');scenery(g,632,175,false,i);moonlight(g,468,60,29);
+  b.append(thumb,el5('span','',item.name));list.append(b);
+  b.onclick=()=>{
+   $('scenes').close();
+   if(night===i)return;
+   night=i;posterBase=null;
+   try{localStorage.setItem('night7',String(i))}catch{}
+   scenery($('sky').getContext('2d'),w,h);$('status').textContent='已切换到'+item.name;
+  }
+ });
+ Array.from(list.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===night)));
+ $('scenes').showModal()
+}
+$('landscape').onclick=pickScene;
+
+function scenery(c,w,h,card=false,look=night){
  const rand=rng(260107),R=(a,b)=>a+(b-a)*rand(),pick=a=>a[Math.floor(rand()*a.length)];
  const phone=w/h<1.1,base=h*(card?.807:.806),u=Math.min(h,w*1.42)/850;
- const sky=grad(c,0,base,[0,'#030920',.29,'#0e2047',.58,'#233e76',.76,'#586198',.91,'#c08394',1,'#ffc18b']);
+ const theme=nights[look],p=theme.colors,sky=grad(c,0,base,[0,p[0],.29,p[1],.58,p[2],.76,p[3],.91,p[4],1,p[5]]);
  fill(c,0,0,w,h,sky);
  glow(c,w*.22,base*.45,w*.47,'#06122bb0',h/w*.78);
  glow(c,w*.82,base*.51,w*.53,'#5456a854',h/w);
@@ -1142,6 +1317,7 @@ function scenery(c,w,h,card=false){
   }
  }
  c.drawImage(fog,0,0,w,base);
+ if(look===0)aurora(c,w,base,field);else if(look===1)glow(c,w*.83,base*.83,w*.5,'#ff996b87',h/w*.5);
  c.save();c.globalCompositeOperation='lighter';
  for(let i=0;i<Math.min(5200,1800*w*h/800000+700);i++){
    const x=rand()*w,y=R(0,base*.95),s=rand()**5,r=(.28+s*.71)*Math.max(.75,u);
@@ -1231,9 +1407,10 @@ function scenery(c,w,h,card=false){
   if(rand()<.032)sparkle(c,x,y,6*u)
  }
  c.restore();
- const water=grad(c,base,h-base,[0,'#363d66',.3,'#1d3259',1,'#060e27']);
+ const water=grad(c,base,h-base,[0,theme.water[0],.3,theme.water[1],1,theme.water[2]]);
  fill(c,0,base,w,h-base,water);
  glow(c,w*.51,base,w*.27,'#ffbc846b',.38);
+ if(look===0)glow(c,w*.81,base,w*.27,'#2eccaa4f',.25*h/w);
  for(let i=0;i<w*.21;i++){
   const x=rand()*w,depth=R(.014,.177)*h,clr=pick(lights);
   c.save();c.globalCompositeOperation='lighter';
@@ -1409,11 +1586,12 @@ function skyMode(on){
  if(flight||theater)return;
  endPen();immersive=on;stage.classList.toggle('quiet',on);$('leaveSky').hidden=!on;
  if(on){showerStart=performance.now();$('leaveSky').focus({preventScroll:true})}
- else{$('shower').focus({preventScroll:true})}
+ else{$('moon').focus({preventScroll:true})}
  $('status').textContent=on?'流星雨，按返回或 Esc 退出':'已返回星空';
  start()
 }
-$('moon').onclick=$('shower').onclick=()=>skyMode(true);
+$('moon').onclick=()=>skyMode(true);
+$('shower').onclick=()=>{$('scenes').close();skyMode(true)};
 $('leaveSky').onclick=()=>skyMode(false);
 $('meet').onclick=()=>viewWall('shuffle5');
 
@@ -1452,8 +1630,8 @@ let twinkles=[],bursts=[],next=0,flight=null,last=0,anim;
 function resize(){
  rockets.length=0;
  w=$('stage').clientWidth;h=$('stage').clientHeight;dpr=clamp(devicePixelRatio,1,2);
- const tips=$('local'),dock=w<=760&&w/h<=1.1?$('center'):stage.querySelector('footer');
- if(tips.parentNode!==dock)dock.prepend(tips);
+
+
  for(const el of [$('sky'),$('festive'),$('live'),$('launch')]){
    el.width=Math.round(w*dpr);el.height=Math.round(h*dpr);
    el.getContext('2d').setTransform(dpr,0,0,dpr,0,0)
@@ -1461,6 +1639,7 @@ function resize(){
  const sky=$('sky').getContext('2d');
  scenery(sky,w,h);paintMoon($('festive').getContext('2d'),w,h);
  if(theater)theater.art=null;
+ if(activity==='map')resizeBoard();
  const rand=rng(907);
  twinkles=Array.from({length:Math.round(Math.min(240,w*h/4600))},()=>[rand()*w,rand()*h*.84,.6+rand()**3*1.4,rand()*tau]);
  render(performance.now())
@@ -1619,12 +1798,13 @@ function render(t){
    if(!flight)riverFrame(ctx,t);
    bursts=bursts.filter(b=>animateBurst(ctx,b,t));
  }
+ if(activity)return;
  if(theater)showFrame(ctx,t);else{if(!flight)meteors(ctx,t);floating(ctx,w,h,reduced.matches?0:t)}
  if(flight)drawFlight(t);else paintGestures(t)
 }
 function frame(t){
  if(t-last>1000/36){render(t);last=t}
- if(!reduced.matches||flight)anim=requestAnimationFrame(frame)
+ if(!activity&&(!reduced.matches||flight))anim=requestAnimationFrame(frame)
 }
 function start(){cancelAnimationFrame(anim);if(!document.hidden){render(performance.now());anim=requestAnimationFrame(frame)}}
 const stage=$('stage'),lampPoints=[],ink=[],hearts=[];
@@ -1687,7 +1867,7 @@ function paintGestures(t){
 function endPen(){
  if(pen)clearTimeout(pen.timer);pen=null;
 }
-function blocked(e){return flight||e.target.closest('button,header,footer')||document.querySelector('dialog[open]')}
+function blocked(e){return !!activity||flight||e.target.closest('button,header,footer')||document.querySelector('dialog[open]')}
 function tapSky(x,y){
  if(atLamp(x,y))viewWall('shuffle5');
  else if(y>=h*.799)launchRiver(x,y);
@@ -1749,7 +1929,7 @@ function measure(){
 }
 words.addEventListener('input',e=>{if(!e.isComposing)measure()});
 words.addEventListener('compositionend',measure);
-for(const el of [write,share,$('skybox'),$('galaxy')]){
+for(const el of [write,share,$('skybox'),$('galaxy'),$('scenes')]){
  if(typeof el.showModal!=='function'){
    el.classList.add('legacy');
    el.showModal=()=>{el.setAttribute('open','');$('stage').inert=true};
@@ -2026,7 +2206,7 @@ function finishFlight(){
 }
 const publicURL='https://djh6668.github.io/starlit-wishes-2027/';
 // A shareable greeting lives in the URL fragment only after an explicit choice.
-const invite=$('invite'),sceneBase=publicURL+'?v=6';
+const invite=$('invite'),sceneBase=publicURL+'?v=7';
 let linkTarget=publicURL;
 function sceneLink({text,tone}){
  const bytes=encodeURIComponent(text).replace(/%([0-9A-F]{2})/g,(_,hex)=>String.fromCharCode(parseInt(hex,16)));
@@ -2051,7 +2231,7 @@ function forgetScene(){
 }
 function receiveScene(){
  const scene=sceneFromHash(location.hash);
- if(!scene||flight||document.querySelector('dialog[open]'))return;
+ if(!scene||activity||flight||document.querySelector('dialog[open]'))return;
  playMessage(scene.text,scene.tone,true)
 }
 function sceneCode(url){
@@ -2107,13 +2287,18 @@ function makePoster(matrix=qr){
  c.drawImage(posterBase,0,0);
  const signed=posterMode==='slip',personal=posterMode==='wish';
  for(const [x,y,s,a] of [[110,652,60,-.16],[949,553,48,.23],[347,1045,38,.14],[756,1036,38,-.19],[115,133,30,-.2]])lantern(c,x,y,s,a);
- const skyMessage=posterMode==='sky',width=skyMessage?167:signed?134:personal?176:214;
+ const skyMessage=posterMode==='sky',art=posterMode==='art',game=posterMode==='score',width=skyMessage?167:signed?134:personal||art||game?176:214;
  for(const sign of [-1,1]){
    const x=540+sign*width;
    line(c,x,521,x+sign*94,521,1.5,'#ffdfa589');sparkle(c,x,521,11)
  }
-  drawText(c,skyMessage?'烟 花 寄 语':signed?'星 愿 签':personal?'我 的 心 愿':'向 星 空 许 愿',540,523,820,signed||skyMessage?51:58);
- if(skyMessage){
+  drawText(c,art?'我 的 星 座':game?'接 住 星 光':skyMessage?'烟 花 寄 语':signed?'星 愿 签':personal?'我 的 心 愿':'向 星 空 许 愿',540,523,820,signed||skyMessage?51:58);
+ if(art)plotCard(c);
+ else if(game){
+  glow(c,540,764,385,'#ffbe6724');
+  drawText(c,String(score),540,738,660,227,'#ffe6a5','Georgia,serif');
+  drawText(c,'15 秒，接住了 '+score+' 颗星',540,940,855,50)
+ }else if(skyMessage){
   const art=letterArt(theater.text,theater.tone,865,370,true);
   paintMessage(c,art,540,791,theater.tone,3.6)
  }else if(signed){
@@ -2177,6 +2362,13 @@ function openShare(mode='greeting',include=false){
    $('poster').alt='烟花寄语，'+theater.text
   }
  }
+ const creation=mode==='art'||mode==='score';
+ $('variant').hidden=creation;
+ if(creation){
+  $('shareTitle').textContent=mode==='art'?'我的星座':'接住了 '+score+' 颗星';
+  $('caption').textContent='海报含'+(mode==='art'?'星座图':'本局成绩')+'，链接和二维码只打开首页。';
+  $('poster').alt=mode==='art'?'用 '+points.length+' 颗星画出的星座':'15 秒内接住了 '+score+' 颗星'
+ }
  $('webLink').textContent=linked?'复制烟花链接':'复制网站链接';
  if(error)$('feedback').textContent='未能生成寄语链接，二维码仍指向首页。';
  share.classList.remove('signed');if(signed){void share.offsetWidth;share.classList.add('signed')}
@@ -2233,7 +2425,7 @@ $('saveShow').onclick=()=>openShare('sky');
 $('back').onclick=leaveShow;
 addEventListener('keydown',e=>{
  if(e.key!=='Escape'||document.querySelector('dialog[open]'))return;
- if(theater)leaveShow();else if(immersive)skyMode(false)
+ if(activity)activity7('');else if(theater)leaveShow();else if(immersive)skyMode(false)
 });
 function setTheater(active){
  endPen();rockets.length=bursts.length=ink.length=hearts.length=0;
@@ -2242,7 +2434,7 @@ function setTheater(active){
  front.clearRect(0,0,w,h)
 }
 function playMessage(text,tone,received=false){
- if(flight)return;
+ if(flight||activity)return;
  const source=theater?theater.source:$('compose');
  if(immersive)skyMode(false);
  if(!received)forgetScene();
@@ -2361,6 +2553,190 @@ function showFrame(c,t){
   c.restore()
  }
 }
+// A single local drawing, kept out of the wall and the share URL.
+let activity='',points=[],stroke=null,stencil=0,artCursor=null;
+const board=$('artCanvas'),history7=[];
+function remember7(){
+ history7.push(points.slice());if(history7.length>52)history7.shift()
+}
+function activity7(mode){
+ if(flight||immersive||theater||document.querySelector('dialog[open]'))return;
+ const previous=activity;
+ endPen();stopRound();stroke=null;artCursor=null;
+ rockets.length=ink.length=hearts.length=bursts.length=0;front.clearRect(0,0,w,h);
+ activity=mode;stage.classList.remove('overlamp');stage.classList.toggle('playing',!!mode);
+ $('play').hidden=!mode;$('studio').hidden=mode!=='map';$('catcher').hidden=mode!=='game';
+ $('clearArt').hidden=mode!=='map';$('pauseGame').hidden=true;
+ if(mode){
+  $('actTitle').textContent=mode==='map'?'画星座':'接星星';
+  if(mode==='map'){resizeBoard();$('leavePlay').focus({preventScroll:true})}
+  else gameScreen('ready')
+ }else if(previous)$(previous+'7').focus({preventScroll:true});
+ start()
+}
+$('map7').onclick=()=>activity7('map');
+$('game7').onclick=()=>activity7('game');
+$('leavePlay').onclick=()=>activity7('');
+function plot(c,x,y,width,height,poster=false){
+ const r=Math.min(width,height),scale=poster?1.8:1;
+ const screen=([a,b])=>[x+width/2+a*r,y+height/2+b*r];
+ const pts=points.map(screen);
+ c.save();c.globalCompositeOperation='lighter';c.lineCap='round';
+ for(let i=1;i<pts.length;i++){
+  line(c,...pts[i-1],...pts[i],5*scale,'#ffc27023');
+  line(c,...pts[i-1],...pts[i],1.4*scale,'#ffe3afcc')
+ }
+ for(let i=0;i<pts.length;i++){
+  const [px,py]=pts[i],big=i===0||i===pts.length-1;
+  glow(c,px,py,(big?31:19)*scale,'#ffb94096');
+  sparkle(c,px,py,scale*(big?14:7+i%4));
+  dot(c,px,py,scale*2.5,'#fffada')
+ }
+ if(!poster&&artCursor){
+  c.beginPath();c.arc(...screen(artCursor),11,0,tau);c.strokeStyle='#fff';c.lineWidth=1.4;c.stroke()
+ }
+ c.restore()
+}
+function paintBoard(){
+ const c=board.getContext('2d'),W=board.clientWidth,H=board.clientHeight;
+ c.clearRect(0,0,W,H);plot(c,0,0,W,H);
+ $('artCount').textContent=points.length+' / 48';
+ $('artCard').disabled=points.length<2;$('clearArt').disabled=!points.length;$('undoArt').disabled=!history7.length;
+ $('artHint').textContent=points.length>=48?'已画满 48 颗星，可以撤销或存海报':points.length===1?'再点一处，把两颗星连起来':points.length?'轻点继续连线，靠近第一颗星就能闭合':'轻点连星，或用手指画出一条星轨';
+ $('exampleArt').lastElementChild.textContent=points.length?'换个图案':'试个图案'
+}
+function resizeBoard(){
+ stroke=null;
+ const W=board.clientWidth,H=board.clientHeight;
+ board.width=Math.round(W*dpr);board.height=Math.round(H*dpr);
+ board.getContext('2d').setTransform(dpr,0,0,dpr,0,0);
+ fitPoints(W,H);artCursor=null;paintBoard()
+}
+function fitPoints(W,H){
+ if(!points.length)return;
+ const s=Math.min(W,H),m=points.reduce((m,[x,y])=>Math.max(m,Math.abs(x)*s/(W/2-12),Math.abs(y)*s/(H/2-12)),1);
+ if(m>1)points=points.map(([x,y])=>[x/m,y/m])
+}
+function place7(pt,drag=false){
+ if(points.length>=48)return;
+ const s=Math.min(board.clientWidth,board.clientHeight),prev=points[points.length-1];
+ const dist=v=>Math.hypot(v[0]-pt[0],v[1]-pt[1])*s;
+ if(prev&&dist(prev)<(drag?clamp(s*.085,24,46):9))return;
+ if(points.length>=3&&dist(points[0])<19)pt=points[0];
+ if(prev&&dist(prev)<7)return;
+ remember7();points.push(pt);paintBoard()
+}
+function track7(e,drag){
+ const b=board.getBoundingClientRect(),s=Math.min(b.width,b.height);
+ artCursor=null;
+ place7([(clamp(e.clientX-b.left,13,b.width-13)-b.width/2)/s,(clamp(e.clientY-b.top,13,b.height-13)-b.height/2)/s],drag)
+}
+board.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ stroke=e.pointerId;if(board.setPointerCapture)board.setPointerCapture(stroke);track7(e,false)
+};
+board.onpointermove=e=>{if(stroke===e.pointerId)track7(e,true)};
+board.onpointercancel=board.onlostpointercapture=board.onpointerup=e=>{if(stroke===e.pointerId)stroke=null};
+if(!window.PointerEvent)board.onclick=e=>track7(e,false);
+board.onkeydown=e=>{
+ const s=Math.min(board.clientWidth,board.clientHeight),dx=(board.clientWidth/2-13)/s,dy=(board.clientHeight/2-13)/s;
+ if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Enter',' '].includes(e.key))return;
+ e.preventDefault();const [x,y]=artCursor||[0,0];
+ if(e.key==='Enter'||e.key===' ')place7([x,y]);
+ else{artCursor=[clamp(x+((e.key==='ArrowRight')-(e.key==='ArrowLeft'))*.08,-dx,dx),clamp(y+((e.key==='ArrowDown')-(e.key==='ArrowUp'))*.08,-dy,dy)];paintBoard()}
+};
+$('clearArt').onclick=()=>{remember7();points=[];artCursor=null;paintBoard()};
+$('undoArt').onclick=()=>{if(!history7.length)return;points=history7.pop();artCursor=null;fitPoints(board.clientWidth,board.clientHeight);paintBoard()};
+$('exampleArt').onclick=()=>{
+ const templates=[
+ [[0,.36],[-.23,.16],[-.37,-.03],[-.35,-.22],[-.18,-.30],[0,-.17],[.18,-.30],[.35,-.22],[.37,-.03],[.23,.16],[0,.36]],
+ [[-.4,-.19],[-.23,-.14],[-.13,-.04],[.05,.03],[.11,.23],[.33,.19],[.4,-.05],[.05,.03]],
+ [[0,-.4],[.235,.324],[-.38,-.12],[.38,-.12],[-.235,.324],[0,-.4]]
+ ];
+ remember7();points=templates[stencil++%templates.length].slice();artCursor=null;paintBoard()
+};
+$('artCard').onclick=()=>{if(points.length>=2)openShare('art')};
+function plotCard(c){
+ const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),xl=Math.min(...xs),xr=Math.max(...xs),yt=Math.min(...ys),yb=Math.max(...ys);
+ const size=Math.min(770/Math.max(.2,xr-xl),405/Math.max(.2,yb-yt));
+ plot(c,540-(1+xl+xr)*size/2,811-(1+yt+yb)*size/2,size,size,true)
+}
+
+// Only time spent playing in the foreground counts.
+const field7=$('skyField');
+let phase='',score=0,spent=0,start7=0,stars=[],loop7=0;
+function stopRound(){
+ cancelAnimationFrame(loop7);loop7=0;stars=[];field7.replaceChildren();phase=''
+}
+function gameScreen(state){
+ phase=state;
+ const live=phase==='live',done=phase==='done',paused=phase==='pause';
+ $('gameWelcome').hidden=live;field7.hidden=$('gameStats').hidden=$('pauseGame').hidden=!live;
+ if(live){$('pauseGame').focus({preventScroll:true});return}
+ $('scoreCard').hidden=!done;
+ $('result7').textContent=done?'接住了 '+score+' 颗星':paused?'星雨已暂停':'接住这场星雨';
+ $('gameHint').textContent=done?(score?'把今晚的星光，装进一张海报。':'点亮发光的星星就能得分。'):paused?'还剩 '+Math.ceil((15000-spent)/1000)+' 秒，已接住 '+score+' 颗星。':'15 秒内，点一下发光的星星就能接住它。';
+ $('run7').textContent=done?'再玩一次':paused?'继续接星':'开始接星';
+ $('run7').focus({preventScroll:true})
+}
+function fall7(star,now,initial=false){
+ star.born=now;star.span=random(2050,3200);
+ star.first=initial?random(.04,.64):0;
+ star.fixed=random(.06,.91);star.x=random(.36,.64)
+}
+function locate7(star,now){
+ const {el,first,born,span,x,fixed,lane}=star;
+ let p=first+(now-born)/span;
+ if(p>=1&&!reduced.matches){fall7(star,now);p=0}
+ // Each star gets a lane so the targets stay distinct on small phones.
+ el.style.left=(lane+star.x)*100/stars.length+'%';
+ el.style.top='calc(38px + (100% - 76px) * '+(reduced.matches?fixed:p)+')'
+}
+function tick7(){
+ if(phase!=='live')return;
+ const now=spent+performance.now()-start7;
+ if(now>=15000){stopRound();gameScreen('done');return}
+ const secs=String(Math.ceil((15000-now)/1000));if($('seconds').textContent!==secs)$('seconds').textContent=secs;
+ $('timeLine').style.transform='scaleX('+(1-now/15000)+')';
+ if(!reduced.matches)for(const star of stars)locate7(star,now);
+ loop7=requestAnimationFrame(tick7)
+}
+function pause7(){
+ if(phase!=='live')return;
+ spent+=performance.now()-start7;
+ cancelAnimationFrame(loop7);if(spent>=15000){stopRound();gameScreen('done')}else gameScreen('pause')
+}
+function catchStar(star){
+ if(phase!=='live')return;
+ const now=spent+performance.now()-start7;
+ if(now>=15000||now-star.last<180)return;
+ star.last=now;$('caught').textContent=String(++score);
+ if(!reduced.matches){
+  const label=el5('span','plus7','+1');label.setAttribute('aria-hidden','true');
+  label.style.left=star.el.style.left;label.style.top=star.el.style.top;field7.append(label);setTimeout(()=>label.remove(),680)
+ }
+ fall7(star,now);locate7(star,now)
+}
+$('run7').onclick=()=>{
+ if(phase!=='pause'){
+  stopRound();score=spent=0;$('caught').textContent='0';
+  for(let lane=0;lane<4;lane++){
+   const el=el5('button','drop7');el.setAttribute('aria-label','接住第'+(lane+1)+'列星星');
+   el.innerHTML='<svg viewBox="0 0 80 80" aria-hidden="true"><use href="#gem7"/></svg>';
+   const star={el,lane,last:-1000};stars.push(star);field7.append(el);fall7(star,0,true);
+   if(window.PointerEvent)el.onpointerdown=e=>{if(e.button===0)catchStar(star)};
+   el.onclick=e=>{if(!window.PointerEvent||e.detail===0)catchStar(star)}
+  }
+ }
+ gameScreen('live');start7=performance.now();
+ for(const star of stars)locate7(star,spent);
+ tick7()
+};
+$('pauseGame').onclick=pause7;
+$('scoreCard').onclick=()=>{if(phase==='done')openShare('score')};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause7()});
+addEventListener('pagehide',pause7);
+
 let resizer;
 addEventListener('resize',()=>{clearTimeout(resizer);resizer=setTimeout(resize,130)});
 document.addEventListener('visibilitychange',()=>{endPen();start()});
