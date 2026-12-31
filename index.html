@@ -311,6 +311,109 @@ body.flying footer{pointer-events:none;visibility:hidden}
  #sharebox.inviting #webLink,#sharebox.inviting #variant{font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){.orbitTrail{display:none}}
+#wall{width:auto;padding:0 17px;letter-spacing:.06em;white-space:nowrap;font-size:15px;color:#ffe5aa;border-color:#ffda9191}
+#wall .ico{width:20px;height:20px}
+#stage.showing #wall,body.flying #wall{display:none}
+#scope{display:flex;border:1px solid #f9dfb140;border-radius:13px;background:#06102799;padding:4px;margin:13px 0 0}
+#scope label{flex:1;position:relative;cursor:pointer;white-space:nowrap}
+#scope input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer}
+#scope span{display:flex;min-height:40px;align-items:center;justify-content:center;gap:5px;border-radius:9px;color:#c8d1e3;font-size:15px}
+#scope input:checked+span{background:#304263;color:white;box-shadow:0 2px 8px #0003}
+#scope #publish:checked+span{background:#5d412e;color:#ffe6ac}
+#scope input:focus-visible+span{outline:2px solid #ffd47d}
+#scope .ico{width:17px;height:17px}
+#privacy{margin:12px 0 16px;line-height:1.6;font-size:13px}
+#scope label{-webkit-tap-highlight-color:transparent}
+#privacy{text-wrap:balance}
+#galaxy.hasEmpty{height:auto;max-height:min(655px,91dvh)}
+#galaxy.hasEmpty #lights .empty5{padding:28px 0 42px;min-height:245px}
+@media(max-height:560px){#galaxy.hasEmpty #lights .empty5{min-height:130px;padding:8px 0 14px}#galaxy.hasEmpty .empty5 canvas{display:none}}
+#postNote{color:#ffdfa5;font-size:13px;margin:10px 0 0}
+#postNote:empty{display:none}
+#galaxy{width:min(554px,calc(100% - 30px));height:min(780px,91vh);height:min(780px,91dvh);padding:0;overflow:hidden;background:radial-gradient(ellipse at 10% 5%,#25366499,transparent 58%),radial-gradient(ellipse at 95% 62%,#4e3d6857,transparent 60%),#09152ff7}
+#galaxy[open]{display:flex;flex-direction:column}
+#galaxy .close{z-index:2}
+.galaxyHead{position:relative;padding:24px 24px 0;flex:none;border-bottom:1px solid #ffdf9b2b;background:radial-gradient(ellipse at 50% -80%,#e6ac6e33,transparent 69%)}
+.galaxyMark{display:flex;align-items:center;justify-content:center;gap:12px;color:#ffda93}
+.galaxyMark i{height:1px;width:78px;background:linear-gradient(90deg,transparent,#ffe39e80)}
+.galaxyMark i:last-child{transform:scaleX(-1)}
+.galaxyMark svg{height:28px;width:28px;filter:drop-shadow(0 0 7px #ffcd7777);stroke-width:1.25}
+#galaxyTitle{color:#fff0c8;margin:6px 0 12px;font-size:29px;letter-spacing:.22em}
+.filters{display:flex;align-items:center;gap:19px;white-space:nowrap}
+.filters button{height:46px;color:#c5d1e5;font-size:15px;position:relative}
+.filters button[aria-pressed=true]{color:#ffe4a6}
+.filters button[aria-pressed=true]:after{content:"";position:absolute;bottom:0;left:3%;width:94%;height:2px;background:#ffd58d;box-shadow:0 0 11px #fedb8e71}
+.filters #shuffle5{margin-left:auto;color:#ffe7ba;gap:5px}
+.filters #refresh5{width:36px;margin:0 -8px 0 -8px}
+.filters .ico{height:18px;width:18px}
+#stream{position:relative;min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;scrollbar-color:#f9da8438 transparent;scrollbar-width:thin;padding:4px 26px;outline-offset:-3px}
+#lights{text-align:left}
+.wishRow{display:flex;gap:16px;padding:19px 0 13px;position:relative}
+.wishRow+.wishRow:before{position:absolute;content:"";inset:0 0 auto 57px;height:1px;background:linear-gradient(90deg,#ffe8b32c,transparent)}
+.wishRow .lantern{position:relative;width:42px;height:58px;flex:none;display:grid;place-items:center}
+.lantern canvas{width:84px;height:80px;position:absolute;pointer-events:none}
+.wishBody{flex:1;min-width:0}
+.wishMeta{display:flex;align-items:center;justify-content:space-between;color:#afbfda;font-size:13px;line-height:1.5}
+.wishMeta span{color:#f6d79e}
+.wishBody p{font:500 20px/1.65 var(--serif);margin:6px 0 4px;color:#fff4db;overflow-wrap:anywhere;letter-spacing:.035em;text-wrap:pretty}
+.wishActions{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.wishActions button{font-size:14px;min-height:40px;padding:0 8px;color:#c4cee3;gap:6px}
+.wishActions .heart5{margin-left:-8px;color:#ffd2c9}
+.wishActions .heart5[aria-pressed=true] .ico{fill:#ff98ac;stroke:#ff98ac;filter:drop-shadow(0 0 6px #ff6682b3)}
+.wishActions .ico{width:18px;height:18px}
+.wishActions .confirm{color:#ffc295}
+.spark5{position:absolute;bottom:47px;left:65px;pointer-events:none;color:#ffadba;animation:rise5 1.25s ease-out forwards}
+.spark5 .ico{fill:#ffa1aa;stroke:none}
+@keyframes rise5{from{opacity:1;transform:translateY(2px) scale(.5)}40%{opacity:1;transform:translate(12px,-22px) scale(1.15)}to{opacity:0;transform:translate(-5px,-62px)}}
+#galaxyBottom{padding:0 22px 18px;background:linear-gradient(0deg,#0b1934,#0b193410);border-top:1px solid #ffe4b024;flex:none}
+#galaxyNote{color:#bccbe2;font-size:13px;line-height:1.45;padding:12px 0}
+#add5{max-width:332px}
+#lights .empty5{margin:0;display:flex;align-items:center;flex-direction:column;justify-content:center;text-align:center;min-height:190px;padding:15px 0 22px}
+.empty5 canvas{width:136px;height:130px;display:block;margin:0 auto}
+.empty5 strong{font:500 21px/1.6 var(--serif);color:#ffe5ae}
+.empty5 span{color:#c6d1e5;font-size:14px;padding:8px 6px}
+#more5{padding:14px;color:#ffdf9f}
+#seeWall{color:#ffdea1;margin:-6px 0 12px;font-size:15px;padding:6px 13px}
+@media(max-width:600px){
+ #wall{font-size:14px;padding:0 11px;gap:5px;height:39px}
+ nav{gap:7px}
+ #share{padding:0 11px}
+ .galaxyHead{padding:17px 19px 0}
+ #galaxyTitle{font-size:25px;margin:4px 0 5px}
+ .filters{gap:14px}
+ .filters button{font-size:14px}
+ #stream{padding:3px 16px}
+ .wishRow{gap:11px}
+ .wishBody p{font-size:18px}
+ #scope span{font-size:14px}
+}
+@media(max-width:405px){
+ #share{width:39px;padding:0}
+ #share span{display:none}
+}
+@media(max-width:355px){
+ :root{--margin:4vw}
+ nav{gap:5px}
+ #wall{padding:0 8px;font-size:13px}
+ .brand{font-size:17px;gap:4px}
+ .brand svg{width:27px;height:27px}
+ #scope span{font-size:12px;gap:3px}
+ .filters{gap:10px}
+ .filters button{font-size:12px}
+ #galaxyBottom{padding:0 14px 12px}
+}
+@media(max-height:650px){
+ #writebox #lanternIcon,.galaxyMark{display:none}
+ #writebox{padding-top:17px}
+ #writeTitle{font-size:22px;margin-bottom:10px}
+ #words{height:99px}
+ .galaxyHead{padding-top:12px}
+ #galaxyTitle{font-size:22px;margin:0}
+ .filters button{height:40px}
+ #galaxyNote{padding:7px 0;font-size:12px}
+ #galaxyBottom{padding-bottom:12px}
+ #add5{height:43px}
+}
 </style>
 </head>
 <body>
@@ -323,6 +426,9 @@ body.flying footer{pointer-events:none;visibility:hidden}
 
 <symbol id="feather" viewBox="0 0 24 24"><path d="M4 20l11-11M7 17l.3-6L14 4.5a4.4 4.4 0 0 1 6.4 6L17 14h-4l2 2-2 1H7ZM3 22h14"/></symbol>
 <symbol id="shell" viewBox="0 0 24 24"><path d="M11 2v4m0 9v5M2 11h4m9 0h5M4 4l3.3 3.3m7.2 7.2 3.5 3.6M4 18l3.5-3.5M17.5 4l-3 3M11 9v4m-2-2h4M21 1v4m-2-2h4m-3 16v4m-2-2h4"/></symbol>
+<symbol id="stars5" viewBox="0 0 24 24"><path d="M9 5C8 11 7 12 2 13c5 1 6 2 7 8 1-6 2-7 7-8-5-1-6-2-7-8Zm8-4c-.6 4-1 4.6-4 5 3 .6 3.5 1.2 4 5 .5-3.8 1-4.4 4-5-3-.4-3.4-1-4-5Z"/><path d="M19.5 15v6m-3-3h6"/></symbol>
+<symbol id="like5" viewBox="0 0 24 24"><path d="M20 5.7a5.35 5.35 0 0 0-7.55.12L12 6.3l-.52-.5a5.35 5.35 0 0 0-7.56.05c-2.2 2.34-1.88 5.63.25 7.9L12 21l7.82-7.38C22.24 11.18 22.13 7.93 20 5.7Z"/></symbol>
+<symbol id="renew5" viewBox="0 0 24 24"><path d="M21 5v6h-6M3 19v-6h6M4.7 8.8A8 8 0 0 1 20.2 10M3.8 14a8 8 0 0 0 15.5 1.3"/></symbol>
 </defs></svg>
 <div id="stage">
 <canvas id="sky" aria-hidden="true"></canvas><canvas id="festive" aria-hidden="true"></canvas><canvas id="live" aria-hidden="true"></canvas>
@@ -332,10 +438,11 @@ body.flying footer{pointer-events:none;visibility:hidden}
 <svg viewBox="0 0 44 44" aria-hidden="true" stroke="currentColor" fill="none" stroke-linecap="round">
 <g id="rays" stroke-width="1.55"><path id="spoke" d="M22 15V6m0-3.5V2M19.3 13.7l-1.7-5.1"/><use href="#spoke" transform="rotate(36 22 22)"/><use href="#spoke" transform="rotate(72 22 22)"/><use href="#spoke" transform="rotate(108 22 22)"/><use href="#spoke" transform="rotate(144 22 22)"/></g><use href="#rays" transform="rotate(180 22 22)"/>
 <path fill="currentColor" stroke="none" d="M22 15Q23 21 28 22Q23 23 22 29Q21 23 16 22Q21 21 22 15"/></svg>星愿之夜</div>
-<nav aria-label="声音与分享">
+<nav aria-label="心愿墙、声音与分享">
+<button id="wall" class="glass" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#stars5"/></svg>心愿墙</button>
 <button id="sound" class="glass" aria-label="开启烟花音效" aria-pressed="false" title="开启烟花音效">
 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#voice"/><path id="waves" d="M16 10l5 5m0-5-5 5"/></svg></button>
-<button id="share" class="glass" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#out"/></svg>分享</button>
+<button id="share" aria-label="分享" class="glass" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#out"/></svg><span>分享</span></button>
 </nav></header>
 <main id="center">
 <p class="en" id="subtitle" lang="en">HAPPY NEW YEAR</p>
@@ -415,14 +522,41 @@ body.flying footer{pointer-events:none;visibility:hidden}
 <button type="submit" class="pill gold" id="light" disabled><svg class="ico" aria-hidden="true"><use href="#shell"/></svg>点亮夜空</button>
 </form>
 </dialog>
+<template id="heartIcon"><svg class="ico" aria-hidden="true"><use href="#like5"/></svg></template>
+<dialog id="galaxy" aria-labelledby="galaxyTitle">
+ <button class="close" aria-label="关闭"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button>
+ <div class="galaxyHead">
+  <div class="galaxyMark" aria-hidden="true"><i></i><svg class="ico"><use href="#stars5"/></svg><i></i></div>
+  <h2 id="galaxyTitle">心愿星河</h2>
+  <div class="filters">
+   <button id="everyone" aria-pressed="true">大家的心愿</button>
+   <button id="own" aria-pressed="false">我的灯</button>
+   <button id="shuffle5"><svg class="ico" aria-hidden="true"><use href="#stars5"/></svg>随机看一盏</button>
+   <button id="refresh5" aria-label="刷新心愿墙" title="刷新"><svg class="ico" aria-hidden="true"><use href="#renew5"/></svg></button>
+  </div>
+ </div>
+ <div id="stream" tabindex="0" aria-label="公开心愿">
+  <div id="lights"></div>
+  <button id="more5" hidden>查看更多心愿</button>
+ </div>
+ <div id="galaxyBottom">
+  <div role="status" id="galaxyNote"></div>
+  <button id="add5" class="pill gold"><svg class="ico" aria-hidden="true"><use href="#lamp"/></svg>我也许个愿</button>
+ </div>
+</dialog>
 <dialog id="writebox" aria-labelledby="writeTitle">
 <button class="close" aria-label="关闭"><svg class="ico" aria-hidden="true"><use href="#close"/></svg></button>
 <canvas id="lanternIcon" width="176" height="170" aria-hidden="true"></canvas>
 <h2 id="writeTitle">写下新年心愿</h2>
 <form id="form">
 <div class="entry"><textarea autofocus id="words" aria-label="新年心愿" rows="3" maxlength="180" placeholder="新的一年，我希望……"></textarea><span id="limit">0 / 48</span></div>
+<fieldset id="scope"><legend class="sr">谁可以看到这盏灯</legend>
+<label><input type="radio" name="visibility" value="only" id="only" checked autocomplete="off"><span>仅自己可见</span></label>
+<label><input type="radio" name="visibility" value="all" id="publish" autocomplete="off"><span><svg class="ico" aria-hidden="true"><use href="#stars5"/></svg>公开到心愿墙</span></label>
+</fieldset>
 <p id="privacy">心愿只留在本页，放飞后可保存为海报。</p>
-<button id="send" type="submit" class="pill gold" disabled><svg class="ico" aria-hidden="true"><use href="#lamp"/></svg>放飞心愿灯</button>
+<button id="send" type="submit" class="pill gold" disabled><svg class="ico" aria-hidden="true"><use id="sendIcon" href="#lamp"/></svg><span id="sendText">放飞心愿灯</span></button>
+<p id="postNote" role="status"></p>
 </form>
 </dialog>
 <dialog id="sharebox" aria-labelledby="shareTitle">
@@ -434,6 +568,7 @@ body.flying footer{pointer-events:none;visibility:hidden}
  <span>扫码播放这句寄语</span><i aria-hidden="true"></i>
 </label>
 <p id="caption"></p>
+<button id="seeWall" hidden>去心愿墙看看我的灯 ›</button>
 <div class="row">
 <button id="save" class="pill gold">保存海报</button>
 <button id="shareImage" class="pill glass">分享海报</button>
@@ -1626,31 +1761,231 @@ function measure(){
  const a=chars(words.value);
  if(a.length>48)words.value=a.slice(0,48).join('');
  $('limit').textContent=Math.min(48,a.length)+' / 48';
- $('send').disabled=!clean(words.value).replace(/[\u200c\u200d\ufe0f]/g,'').trim()
+ $('send').disabled=sending||!clean(words.value).replace(/[\u200c\u200d\ufe0f]/g,'').trim()
 }
 words.addEventListener('input',e=>{if(!e.isComposing)measure()});
 words.addEventListener('compositionend',measure);
-$('wish').onclick=()=>{if(!flight){measure();write.showModal();words.focus()}};
-for(const el of [write,share,$('skybox')]){
+for(const el of [write,share,$('skybox'),$('galaxy')]){
  if(typeof el.showModal!=='function'){
    el.classList.add('legacy');
    el.showModal=()=>{el.setAttribute('open','');$('stage').inert=true};
-   el.close=()=>{el.removeAttribute('open');$('stage').inert=false}
+   el.close=()=>{el.removeAttribute('open');$('stage').inert=false;el.dispatchEvent(new Event('close'))}
  }
  el.querySelector('.close').onclick=()=>el.close();
  el.addEventListener('click',e=>{
-  if(e.target!==el)return;
+  if(e.target!==el||el===write&&sending)return;
   const r=el.getBoundingClientRect();
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)el.close()
  })
 }
-$('form').onsubmit=e=>{
- e.preventDefault();measure();if($('send').disabled)return;
- rockets.length=0;wish=clean(words.value);wishYear=year;words.value='';write.close();
+// Only the public wall uses the network. A browser token permits withdrawal.
+const wallAPI='https://yrhcptvckenxmjblmqze.supabase.co/rest/v1/rpc/starlit_wall',wallKey='sb_publishable_1AWfuB_dECasvxfDuy8GJA_zzT3VQfG';
+const galaxy=$('galaxy'),note5=$('galaxyNote'),lights=$('lights'),stream=$('stream');
+let wallMode='everyone',wallVersion=0,wallTimer=0,wallBusy=false,ticket=null,sending=false,published=false;
+const errors5={bad:'请写下 1 到 48 个字的心愿。',filter:'请去掉网址、手机号或联系方式。',rate:'放慢一点，稍后再试。',missing:'这盏心愿灯已被撤回或暂不可见。',denied:'请在发布心愿的原浏览器操作。',storage:'请允许本地存储，以便撤回自己的心愿。',offline:'暂时连不上心愿墙，请稍后刷新。'};
+function newTicket(){
+ const bytes=crypto.getRandomValues(new Uint8Array(16));
+ return Array.from(bytes,n=>n.toString(16).padStart(2,'0')).join('')
+}
+function device5(create){
+ try{
+  const k='starlit-wall-device';
+  let key=localStorage.getItem(k);
+  if(/^[0-9a-f]{32}$/.test(key))return key;
+  if(create){
+   key=newTicket();localStorage.setItem(k,key);
+   if(localStorage.getItem(k)===key)return key
+  }
+ }catch{}
+ if(create)throw Error('storage');
+ return ''
+}
+async function wallCall(action,extra={}){
+ const device=device5(!['list','random'].includes(action));
+ const headers={'Content-Type':'application/json'};
+ if(wallKey)headers.apikey=wallKey;
+ const ctl=typeof AbortController==='function'?new AbortController():null;
+ let timer;
+ try{
+  const sendRequest=()=>fetch(wallAPI,{method:'POST',headers,referrerPolicy:'no-referrer',cache:'no-store',redirect:'error',credentials:'omit',body:JSON.stringify({payload:{action,device,...extra}}),signal:ctl?ctl.signal:undefined})
+   .then(async res=>{
+    const out=await res.json();
+    if(!res.ok||!out||out.error)throw Error(out&&out.error||'offline');
+    return out
+   });
+  const req=sendRequest().catch(async err=>{
+    if(err.name!=='TypeError'||!['list','random'].includes(action))throw err;
+    await new Promise(done=>setTimeout(done,370));return sendRequest()
+  });
+  return await Promise.race([req,new Promise((_,reject)=>timer=setTimeout(()=>{if(ctl)ctl.abort();reject(Error('offline'))},9500))])
+ }finally{clearTimeout(timer)}
+}
+function visibility5(){
+ const pub=$('publish').checked;
+ $('privacy').textContent=pub?'所有人可见，请勿填写隐私。仅限原浏览器撤回。':'心愿仅在本页放飞，可以保存为海报。';
+ $('sendText').textContent=sending?'正在公开…':pub?'公开并放飞':'放飞心愿灯';
+ $('sendIcon').setAttribute('href',pub?'#stars5':'#lamp');
+ $('postNote').textContent=''
+}
+$('scope').onchange=visibility5;
+function writeWish(){
+ if(flight||sending)return;
+ $('only').checked=true;visibility5();measure();write.showModal();words.focus()
+}
+$('wish').onclick=writeWish;
+$('add5').onclick=()=>{galaxy.close();writeWish()};
+function setSending(on){
+ sending=on;words.readOnly=on;$('scope').disabled=on;
+ write.querySelector('.close').disabled=on;
+ visibility5();measure()
+}
+write.addEventListener('cancel',e=>{if(sending)e.preventDefault()});
+$('form').onsubmit=async e=>{
+ e.preventDefault();measure();if(sending||$('send').disabled)return;
+ const body=clean(words.value),pub=$('publish').checked;
+ if(pub&&Array.from(body).length>48){$('postNote').textContent='包含组合表情，请精简到 48 个字符以内。';return}
+ if(pub){
+  if(!window.crypto||!crypto.getRandomValues){$('postNote').textContent='当前浏览器暂不支持公开放飞。';return}
+  if(!ticket||ticket.body!==body)ticket={body,nonce:newTicket()};
+  setSending(true);
+  try{
+   const out=await wallCall('post',ticket);
+   if(!out.id)throw Error('offline')
+  }catch(err){
+   setSending(false);
+   $('postNote').textContent=errors5[err.message]&&err.message!=='offline'?errors5[err.message]:'尚未确认是否公开。可原文重试，或去「我的灯」核对。';
+   return
+  }
+  setSending(false)
+ }
+ published=pub;ticket=null;rockets.length=0;wish=body;wishYear=year;words.value='';write.close();
  flight={start:performance.now()};$('center').inert=true;document.body.classList.add('flying');endPen();hearts.length=ink.length=0;
- $('status').textContent='心愿灯已放飞';
+ $('status').textContent=pub?'已公开到心愿墙':'心愿灯已放飞';
  if(reduced.matches)finishFlight();else start()
 };
+function el5(tag,cls,text){
+ const node=document.createElement(tag);
+ if(cls)node.className=cls;
+ if(text!==undefined)node.textContent=text;
+ return node
+}
+function addLamp(box,n,large=false){
+ const c=document.createElement('canvas');c.width=large?272:168;c.height=large?260:160;
+ const g=c.getContext('2d');
+ lantern(g,c.width/2,c.height*.47,large?119:61,n%2?.13:-.13);
+ c.setAttribute('aria-hidden','true');box.append(c)
+}
+function empty5(title,details){
+ galaxy.classList.add('hasEmpty');const box=el5('div','empty5');addLamp(box,0,true);
+ box.append(el5('strong','',title),el5('span','',details));lights.replaceChildren(box)
+}
+function drawWish5(item){
+ const row=el5('article','wishRow'),side=el5('div','lantern'),content=el5('div','wishBody'),meta=el5('div','wishMeta'),actions=el5('div','wishActions');
+ row.dataset.key=String(item.id);addLamp(side,item.id);
+ const time=new Date(Number(item.created)+zone).toISOString();
+ meta.append(el5('span','',item.hidden?'已隐藏 · 仅自己可见':item.mine?'我的心愿灯':'匿名心愿灯'),el5('time','',time.slice(5,10).replace('-','月')+'日 · '+time.slice(11,16)));
+ const msg=el5('p','',item.body);msg.dir='auto';
+ const like=el5('button','heart5'),heartIcon=$('heartIcon').content.cloneNode(true);
+ like.append(heartIcon,el5('span'));like.setAttribute('aria-label','为这盏灯送祝福');
+ function label(){
+  like.setAttribute('aria-pressed',String(!!item.blessed));
+  like.lastChild.textContent=(item.blessed?'已祝福':'送祝福')+(item.hearts?' · '+item.hearts:'')
+ }
+ label();like.hidden=!!item.hidden;
+ const act=el5('button','',item.mine?'撤回':'举报');
+ let confirmTimer;
+ async function mutate(action){
+  if(wallBusy)return;
+  const version=++wallVersion;
+  wallBusy=true;like.disabled=act.disabled=true;
+  try{
+   const result=await wallCall(action,{id:item.id});
+   if(version!==wallVersion)return;
+   if(action==='heart'){
+    item.blessed=true;item.hearts=result.hearts;label();
+    note5.textContent='你的祝福已点亮这盏灯';
+    if(!reduced.matches){
+     const s=el5('span','spark5');s.append($('heartIcon').content.cloneNode(true));row.append(s);setTimeout(()=>s.remove(),1400)
+    }
+   }else{
+    row.remove();
+    if(!lights.querySelector('.wishRow')){wallBusy=false;loadWall(wallMode);return}
+    note5.textContent=action==='remove'?'心愿已撤回':'已举报，这盏灯不再向你展示。'
+   }
+  }catch(e){
+   if(version===wallVersion)note5.textContent=errors5[e.message]||errors5.offline
+  }finally{
+   if(version===wallVersion){wallBusy=false;like.disabled=act.disabled=false;schedule5()}
+  }
+ }
+ like.onclick=()=>{if(item.blessed){note5.textContent='你已经祝福过这盏灯了';return}mutate('heart')};
+ act.onclick=()=>{
+  if(wallBusy)return;
+  if(act.classList.contains('confirm')){
+   clearTimeout(confirmTimer);act.classList.remove('confirm');act.textContent=item.mine?'撤回':'举报';
+   mutate(item.mine?'remove':'report');return
+  }
+  act.classList.add('confirm');act.textContent=item.mine?'确认撤回？':'确认举报？';
+  clearTimeout(wallTimer);
+  confirmTimer=setTimeout(()=>{act.classList.remove('confirm');act.textContent=item.mine?'撤回':'举报';if(row.isConnected)schedule5()},5000)
+ };
+ actions.append(like,act);content.append(meta,msg,actions);row.append(side,content);return row
+}
+function schedule5(){
+ clearTimeout(wallTimer);
+ if(!galaxy.hasAttribute('open')||wallMode!=='everyone'||document.hidden)return;
+ wallTimer=setTimeout(()=>{
+  if(!wallBusy&&stream.scrollTop<4&&lights.querySelectorAll('.wishRow').length<=12&&!lights.contains(document.activeElement))loadWall('everyone',false,true);
+  else schedule5()
+ },30000)
+}
+async function loadWall(mode,append=false,quiet=false){
+ if(wallBusy||!galaxy.hasAttribute('open'))return;
+ const version=++wallVersion;
+ clearTimeout(wallTimer);wallMode=mode;wallBusy=true;
+ for(const id of ['everyone','own','shuffle5'])$(id).setAttribute('aria-pressed',String(id===mode));
+ const last=lights.querySelector('.wishRow:last-child');
+ const before=append&&last?Number(last.dataset.key):0;
+ if(!quiet){
+  note5.textContent='正在寻找心愿灯…';
+  if(!append){lights.replaceChildren();$('more5').hidden=true;stream.scrollTop=0}
+ }
+ stream.setAttribute('aria-busy','true');
+ try{
+  const out=mode==='own'&&!device5(false)?{items:[]}:await wallCall(mode==='shuffle5'?'random':'list',{mine:mode==='own',before});
+  if(version!==wallVersion)return;
+  if(!Array.isArray(out.items))throw Error('offline');
+  if(quiet&&(stream.scrollTop>4||lights.contains(document.activeElement)))return;
+  if(!append){lights.replaceChildren();galaxy.classList.remove('hasEmpty')}
+  out.items.forEach(item=>lights.append(drawWish5(item)));
+  const empty=!lights.querySelector('.wishRow');
+  if(empty)empty5(mode==='own'?'还没有公开的灯':'等你点亮第一盏灯',mode==='own'?'这里仅显示本浏览器公开放飞的心愿。':'选择「公开到心愿墙」，让大家为你送祝福。');
+  $('more5').hidden=!out.more||mode==='shuffle5';
+  note5.textContent=mode==='own'?'仅显示本浏览器公开过的心愿':mode==='shuffle5'?'再点一次「随机看一盏」可重新抽取':'只有选择公开的心愿才会出现在这里'
+ }catch(e){
+  if(version!==wallVersion)return;
+  if(!lights.children.length)empty5('暂时连不上心愿墙','点右上角刷新，或稍后再来。');
+  note5.textContent=errors5[e.message]||errors5.offline
+ }finally{
+  if(version===wallVersion){wallBusy=false;stream.removeAttribute('aria-busy');schedule5()}
+ }
+}
+function hideWall5(){
+ ++wallVersion;wallBusy=false;clearTimeout(wallTimer);lights.replaceChildren();
+ $('more5').hidden=true
+}
+function viewWall(mode='everyone'){
+ if(flight||theater)return;
+ if(share.hasAttribute('open'))share.close();
+ hideWall5();galaxy.showModal();loadWall(mode)
+}
+$('wall').onclick=()=>viewWall();
+$('seeWall').onclick=()=>viewWall('own');
+for(const id of ['everyone','own','shuffle5'])$(id).onclick=()=>loadWall(id);
+$('refresh5').onclick=()=>loadWall(wallMode);
+$('more5').onclick=()=>loadWall(wallMode,true);
+galaxy.addEventListener('close',()=>{if(!galaxy.hasAttribute('open'))hideWall5()});
+document.addEventListener('visibilitychange',schedule5);
 function drawText(c,text,cx,cy,maxWidth,size,col='#fff3d2',family='"Noto Serif SC","Songti SC","SimSun",serif'){
  c.save();c.textAlign='center';c.textBaseline='middle';c.font='500 '+size+'px '+family;
  c.fillStyle=col;c.shadowColor='#030b23';c.shadowBlur=size*.5;
@@ -1846,6 +2181,12 @@ function openShare(mode='greeting',include=false){
  $('shareTitle').textContent=signed?'新年签 · '+slip[0]:personal?'心愿已放飞':'分享新年祝福';
  $('caption').textContent=personal?'海报含心愿，复制链接不会带上心愿。':signed?slip[1]+slip[2]:'长按保存海报，邀朋友扫码放烟花。';
  $('poster').alt=(personal?wishYear:year)+' '+(signed?'新年签，'+slip.join(''):'新年快乐，'+(personal?wish:'愿新的一年，常有惊喜，常有欢喜。'));
+ $('seeWall').hidden=!(published&&personal);
+ if(published&&personal){
+  $('shareTitle').textContent='已公开放飞';
+  $('caption').textContent='这盏灯已出现在心愿墙，所有访客可见。'
+ }
+ if(mode==='greeting'&&published&&!theater)$('caption').textContent='海报未显示心愿，已公开的心愿仍在墙上。';
  $('variant').textContent=signed?'再抽一签':personal?'隐藏心愿':wish?'显示心愿':'抽新年签';
  if(theater){
   $('variant').textContent=mode==='sky'?'隐藏寄语':'显示寄语';
